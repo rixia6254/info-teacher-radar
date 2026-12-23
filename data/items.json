@@ -1,24 +1,12 @@
 {
-  "generatedAt": "2026-12-22T11:56:24.447+09:00",
+  "generatedAt": "2026-12-23T10:51:36.693+09:00",
   "items": [
     {
-      "id": "sha1:f1916dba96f40eece5320dc547b55ffd8089c4ac",
-      "title": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」",
-      "url": "https://ict-enews.net/2026/12/22ictconnect21",
+      "id": "sha1:8df05cc0e4dbf5256697391b4c97cabc7eca313c",
+      "title": "「こんな道具があったら」を形に。グラフィックデザイナーがAIとつくる無料Webツール集「nextform LABORATORY」",
+      "url": "https://ict-enews.net/zoomin/23nextform-laboratory",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:25:03.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "GIGA"
-      ],
-      "score": 34
-    },
-    {
-      "id": "sha1:249737d29538dc75758983a4eed6ab9bd42b52cc",
-      "title": "ユーバー、全世代が楽しめる・作って囲んで遊ぶ「AI×すごろく」を提供開始",
-      "url": "https://ict-enews.net/2026/12/22yuber-3",
-      "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:24:46.000+09:00",
+      "publishedAt": "2026-12-23T10:07:28.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -26,11 +14,11 @@
       "score": 34
     },
     {
-      "id": "sha1:d312f2ea56fc3168b6fb10167f7b25f599d376a0",
-      "title": "有料講座に求める価値は「学習効率」利用理由・利用後のメリットともに約半数が重視 =パセリ調べ=",
-      "url": "https://ict-enews.net/2026/12/22brush-up",
+      "id": "sha1:2b74e04dae657b8283e990adeb367539d0d20b46",
+      "title": "正面と右から見た図が同じなら、積み木の数も同じ？",
+      "url": "https://ict-enews.net/2026/12/23quickenbrain",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:24:28.000+09:00",
+      "publishedAt": "2026-12-23T10:07:05.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -38,11 +26,23 @@
       "score": 34
     },
     {
-      "id": "sha1:18a706deb348c983b545f5837196b34eb2ab3801",
-      "title": "子ども向けプログラミング教室の97.0%が「3Dモデリング講座」に関心 =エクシード調べ=",
-      "url": "https://ict-enews.net/2026/12/22tfe-2",
+      "id": "sha1:90ca37bedca473722ef31478716da2641d4b87bb",
+      "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施",
+      "url": "https://ict-enews.net/2026/12/23polimill-4",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:24:17.000+09:00",
+      "publishedAt": "2026-12-23T09:38:56.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "教育委員会・自治体"
+      ],
+      "score": 34
+    },
+    {
+      "id": "sha1:143ab5accad07ab7d9855b77965d6e0e21980b04",
+      "title": "【AI時代の教育調査】保護者の約8割「必要な能力は変わる」= NEXER Groupとアイエスエイ調べ=",
+      "url": "https://ict-enews.net/2026/12/23nexer-5",
+      "source": "ICT教育ニュース",
+      "publishedAt": "2026-12-23T09:38:43.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -50,11 +50,11 @@
       "score": 34
     },
     {
-      "id": "sha1:48673ac30f4f9bb1cbaa84143606c9c0e6362986",
-      "title": "目白大学、氷野善寛教授開発の「ONDOKU Studio」が日本e-Learning大賞で受賞",
-      "url": "https://ict-enews.net/2026/12/22mejiro",
+      "id": "sha1:9c8b44ecde53ff74bac95c8a2231451372376f01",
+      "title": "学習塾・個別指導塾10社のAI回答を調査、「学年・目的」20問では？「費用・時期・講習」20問では？=プレティアジャパン調べ=",
+      "url": "https://ict-enews.net/2026/12/23plateer",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:23:56.000+09:00",
+      "publishedAt": "2026-12-23T09:38:21.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -62,11 +62,11 @@
       "score": 34
     },
     {
-      "id": "sha1:f11dcf6c6813bff1411ba5805699e6711725ec34",
-      "title": "ベーシックと順天堂大学、高度遠隔手術教育システムの共同研究",
-      "url": "https://ict-enews.net/2026/12/22basic",
+      "id": "sha1:885a353db0ccdd99cc8d1389743fb4f9ef53b639",
+      "title": "ワオ高校、2027年度新入学入試・「1月出願」受付がスタート",
+      "url": "https://ict-enews.net/2026/12/23wao-6",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:23:41.000+09:00",
+      "publishedAt": "2026-12-23T09:38:01.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -74,11 +74,11 @@
       "score": 34
     },
     {
-      "id": "sha1:350ec1c52c379b8b22519216d044c73ac2566855",
-      "title": "金沢工業大学、大型物流ドローン「エアシェルパ」が東京消防庁の共同研究開発事業に採択",
-      "url": "https://ict-enews.net/2026/12/22kanazawa-it-5",
+      "id": "sha1:0b73089e0901320438abb1dc020df589df98730e",
+      "title": "滋賀大学、「データサイエンスみらい創造館完成披露式典」と「データサイエンス・キャリアフォーラム」1月開催",
+      "url": "https://ict-enews.net/2026/12/23shiga-u",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:23:28.000+09:00",
+      "publishedAt": "2026-12-23T09:37:45.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -86,11 +86,11 @@
       "score": 34
     },
     {
-      "id": "sha1:f86f665ba70ba33aa2b5a615a526caa2b9673f8b",
-      "title": "ラグザス、プログラミングスクール「Ninja Code」でクリスマスキャンペーン開催",
-      "url": "https://ict-enews.net/2026/12/22ninjacode",
+      "id": "sha1:1770ba033921690427f6b53476ae7da458d5c625",
+      "title": "一橋大学国際教育交流センター・AJALT・AIサプリ、日本語学習効果を検証する研究を開始",
+      "url": "https://ict-enews.net/2026/12/23aisapuri",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:23:02.000+09:00",
+      "publishedAt": "2026-12-23T09:37:27.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -98,11 +98,11 @@
       "score": 34
     },
     {
-      "id": "sha1:464ee03cede3f10c9ab09c6ee127d0c318635c48",
-      "title": "ASOLAB.、諏訪実業高等学校でドローン安全体験学習を実施",
-      "url": "https://ict-enews.net/2026/12/22asolab",
+      "id": "sha1:094e2ec9fed11866348a42b7bc0e54588fa3a5f5",
+      "title": "追手門学院大学、多機能型AIアドバイザー「OIDAI＋」半年で4592人が利用",
+      "url": "https://ict-enews.net/2026/12/23otemon-2",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:22:48.000+09:00",
+      "publishedAt": "2026-12-23T09:37:10.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -110,11 +110,11 @@
       "score": 34
     },
     {
-      "id": "sha1:fdd23f4fe6a40ed67b0263af0aa4784b14a9a6b5",
-      "title": "SHIFT AI、福岡市の4施設でシニア向け生成AI講座を実施",
-      "url": "https://ict-enews.net/2026/12/22shift-ai-2",
+      "id": "sha1:0c6c4e5ec896f15ddfc9116400b8e1b1a1833f77",
+      "title": "飛鳥未来高校グループ、在籍生徒数が2万5000人を突破",
+      "url": "https://ict-enews.net/2026/12/23sanko",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:22:34.000+09:00",
+      "publishedAt": "2026-12-23T09:36:51.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -122,11 +122,11 @@
       "score": 34
     },
     {
-      "id": "sha1:5883969720bcfbc653e0bbe20c94e2186af937dd",
-      "title": "TAC、USCPA受験オンラインセミナー「短期合格の秘訣は2つ！TAC総合本科生の魅力公開」26日開催",
-      "url": "https://ict-enews.net/2026/12/22tac-13",
+      "id": "sha1:1ccbbae11d7277ca9f6213d3a973cd87fe70db95",
+      "title": "ASTRAX代表が星の杜高校で「月面シティ開拓プロジェクト：月の土地を利用した月面コミュニティ」の講義実施",
+      "url": "https://ict-enews.net/2026/12/23astrax",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:22:17.000+09:00",
+      "publishedAt": "2026-12-23T09:36:30.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -134,11 +134,11 @@
       "score": 34
     },
     {
-      "id": "sha1:3a1c9a280857ac30fc1fa794d4b9d273388955c2",
-      "title": "TAC、【教員講座】オンライン体験講義「教職教養教育心理　第1回」25日・1月6日開催",
-      "url": "https://ict-enews.net/2026/12/22tac-12",
+      "id": "sha1:08ae8eff5d01866c37f6ea21901273a511c5cee5",
+      "title": "NTTドコモ、創作絵画コンクールとプログラミングコンテストの受賞者が決定",
+      "url": "https://ict-enews.net/2026/12/23docomo-6",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:22:05.000+09:00",
+      "publishedAt": "2026-12-23T09:36:11.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -146,11 +146,11 @@
       "score": 34
     },
     {
-      "id": "sha1:0d32f1ea54e2be2b09f8cf926803c39a04997540",
-      "title": "月刊「先端教育」、高校教育を考える「教育構想サミット2027・春」2月3日開催",
-      "url": "https://ict-enews.net/2026/12/22sentankyo-2",
+      "id": "sha1:be744d0ce341004ff9d4ed29560f4e9d3fe74ecc",
+      "title": "産経新聞社、「第5回 高校生ecoアイデアコンテスト」開催",
+      "url": "https://ict-enews.net/2026/12/23sankei-4",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:22:04.000+09:00",
+      "publishedAt": "2026-12-23T09:35:53.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -158,11 +158,11 @@
       "score": 34
     },
     {
-      "id": "sha1:f97c21cf5b9c886b44d6a99bd044e7e4cbfe1dfa",
-      "title": "小中学生向けの無料しごと図鑑「ミライ図鑑」が冬休み特集と「みんなでクイズ」など公開",
-      "url": "https://ict-enews.net/2026/12/22mirai-zukan",
+      "id": "sha1:1fd5a4b70a6264344e1ed569b1a8f58de133073c",
+      "title": "広島工業大学、広島県委託事業／AI・データサイエンスに係る公開講座2月13日・20日開催",
+      "url": "https://ict-enews.net/2026/12/23it-hiroshima",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:21:18.000+09:00",
+      "publishedAt": "2026-12-23T09:35:39.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -170,11 +170,11 @@
       "score": 34
     },
     {
-      "id": "sha1:75ace39a3ebe78bf5cb00a92c542c3b7ab0d26f6",
-      "title": "最難関大学受験専門塾「厚胤塾」、公式YouTubeチャンネルで合格体験記インタビュー動画配信開始",
-      "url": "https://ict-enews.net/2026/12/22koushin-jyuku",
+      "id": "sha1:4155dda84a0c5934153fa97acde42a2d98ecf455",
+      "title": "TAC、国際セキュリティ資格「CompTIA CySA+（CS0-003）」Web模擬試験10%OFFキャンペーン実施",
+      "url": "https://ict-enews.net/2026/12/23tac-13",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:21:07.000+09:00",
+      "publishedAt": "2026-12-23T09:35:19.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -182,11 +182,11 @@
       "score": 34
     },
     {
-      "id": "sha1:d20ff678fa877000a4a390e43842dfd4e99e23de",
-      "title": "AFBデジタルエンタテインメントと吉和の森、デジタル人材育成およびWeb集客支援における連携を強化",
-      "url": "https://ict-enews.net/2026/12/22yoshikazunomori",
+      "id": "sha1:6595058e90bb2cde46f55c761aff271bd4ed3c9c",
+      "title": "斎久工業、「Monoxer」を活用した資格取得支援で新入社員の合格率が全国合格率を大きく上回る",
+      "url": "https://ict-enews.net/2026/12/23monoxer-6",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:20:55.000+09:00",
+      "publishedAt": "2026-12-23T09:35:03.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -194,11 +194,11 @@
       "score": 34
     },
     {
-      "id": "sha1:6cb3861d7b68c9fad90b3508e38d3c5c360c9e3e",
-      "title": "「ラインズの軌跡～社員の声でたどる、これまでとこれから～」で3本の記事公開",
-      "url": "https://ict-enews.net/2026/12/22education-2",
+      "id": "sha1:e0cec05541a2ea7f9579a6e7099495da0ed6efe1",
+      "title": "コンバイン、洋楽×英語学習プラットフォーム「Singit」日本国内向けサービス開始",
+      "url": "https://ict-enews.net/2026/12/23combine",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:20:43.000+09:00",
+      "publishedAt": "2026-12-23T09:34:44.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -206,11 +206,11 @@
       "score": 34
     },
     {
-      "id": "sha1:fd0b3040bb70316cb2873c09fd3738ee73a36541",
-      "title": "Steamゲームコードやグッズがもらえる！「セガ＆アトラス 配信者応援プログラム」実施中",
-      "url": "https://ict-enews.net/2026/12/22sega",
+      "id": "sha1:a3ee1f8d15c11b5c8707a467c888d135166d2747",
+      "title": "アルク、語学学習アプリ「booco」の有料プランの新機能に「コース機能」提供開始",
+      "url": "https://ict-enews.net/2026/12/23alc-6",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:20:33.000+09:00",
+      "publishedAt": "2026-12-23T09:34:26.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -218,11 +218,11 @@
       "score": 34
     },
     {
-      "id": "sha1:11bff0c0c4c42d07983356079b562fab15b96b05",
-      "title": "飼い主が犬との暮らしをオンラインで学ぶ「飼い主の学校」、紹介アニメ公開",
-      "url": "https://ict-enews.net/2026/12/22tokyo-dogs",
+      "id": "sha1:3445b35007d6f575ff4857b51057ee6d0e234bd5",
+      "title": "うねり、無料のeラーニングサイト「しごおもTV 学び放題」を公開",
+      "url": "https://ict-enews.net/2026/12/23uneri-inc",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:20:23.000+09:00",
+      "publishedAt": "2026-12-23T09:34:06.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -230,11 +230,11 @@
       "score": 34
     },
     {
-      "id": "sha1:de1937b8cb6ad636c4d21510075dcd91eebb33a8",
-      "title": "子ども向け社会体験アプリ「ごっこランド」、松竹の新パビリオン「カブキをたのしもう！」登場",
-      "url": "https://ict-enews.net/2026/12/22shochiku",
+      "id": "sha1:27b2a5d55289fbf55004e1b00efa0ef3b247265d",
+      "title": "サンワサプライ、iPadをノートPCのように使えるタッチパッド搭載のケース一体型キーボード発売",
+      "url": "https://ict-enews.net/2026/12/23sanwa-7",
       "source": "ICT教育ニュース",
-      "publishedAt": "2026-12-22T10:18:59.000+09:00",
+      "publishedAt": "2026-12-23T09:33:51.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -246,7 +246,7 @@
       "title": "児童生徒向け教材等",
       "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370023.htm",
       "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
       "tab": "MEXT",
       "tags": [
         "文科省"
@@ -258,12 +258,582 @@
       "title": "授業目的公衆送信補償金制度",
       "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00395.html",
       "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
       "tab": "MEXT",
       "tags": [
         "文科省"
       ],
       "score": 23
+    },
+    {
+      "id": "sha1:a5fd12edab45d1e9fa387adee15b27641075aa4b",
+      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T09:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:4ddda8eab48541c46116d30578204760c015cbc7",
+      "title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T08:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:53011fa297181e6c8e758c287ab9ea3deb1e1b8c",
+      "title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:4e34c86ce72dbd1eb8b1ab78290271737a574f3c",
+      "title": "AI利用料を削るだけでは、総コストは減らない？　CIOが見るべき「成果1件当たり総原価」",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news070.html",
+      "source": "ITmedia エンタープライズ",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ITmedia",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:abac466b8f4897868abe357ac9d100b6890c33f8",
+      "title": "PHP2Shell騒動から考えるAI内製サービスのリスク　認証と権限の設計をどう見直す",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news012.html",
+      "source": "ITmedia エンタープライズ",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ITmedia",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:4927556d84be4046f595aa3af39031ea1013768f",
+      "title": "更新していないiPhone、開くだけで感染　スパイ用ツールが暗号資産狙いに“転用”",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news034.html",
+      "source": "ITmedia エンタープライズ",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ITmedia",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:b08edfd20b593e64fc3b9ed77beab37ddd0595ee",
+      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T11:28:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:1f3c8d0a322df7b18c71aa7785d07e712e83fb49",
+      "title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T11:25:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "エンタープライズ"
+      ],
+      "score": 20
+    },
+    {
+      "id": "sha1:e95d786104f203de75a2b0e3767b29faacdde3ac",
+      "title": "京都・滋賀の学習塾・学校向け「Papyrus教材展示会2027」に初出展。1月14日に滋賀・草津会場、15日に京都会場 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IbTlXSXJsUzkxaWVHakZYSERnNHpfWktVUFJHNGtlOG1uck5pUTBjSGVER1lRSDBoRXk3TnliVjZFVktKLS1IMjFYRmJhc2pRX0pOWTN5ZXpJXy1QVkFidXNsQ3Z0RnFKOEZUUFFxVll0dmhQNHdRdV9KZw?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T12:15:24.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 19
+    },
+    {
+      "id": "sha1:3306dbe1e7ab41cd3bfac9f6e13f20c925856eeb",
+      "title": "教育の情報化に関する方針等",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink1",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:7f03210c17b16249d2b3da3a93a314c87f1dcf24",
+      "title": "GIGAスクール構想",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink2",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:843632ce77d563ab21050c0904da07571160ebe7",
+      "title": "教科指導におけるICT活用",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink4",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:9e2144d6aad2a4bc962709fafad6b15a49252fab",
+      "title": "ICT環境整備・運用",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink5",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:d2dbc8f727d73c04fb9af4551774a62b9abce683",
+      "title": "文部科学省サイト「教育の情報化の推進」をリニューアルしました。",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/mext_03259.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:51aaf1d851dfb7275b769c348a260a1c98ac381f",
+      "title": "学校教育の情報化の推進に関する法律",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1418577.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:3ff7b8bd8b76b7ef8d7caaa6263a69cbe63e4a86",
+      "title": "教育の情報化に関する手引き",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00117.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:817ca387a07cd94954416219b8efde93886e77d4",
+      "title": "検討会・有識者会議",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369607.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "会議資料"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:2a4e0711f85c5c17f39331532889fcc45fba2af4",
+      "title": "GIGAスクール構想について",
+      "url": "https://www.mext.go.jp/a_menu/other/index_00011111.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:da6e0ef99fb10c828dd2fb2ee37397113ac2c973",
+      "title": "情報活用能力の育成",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369615.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:0492df1f13eaad691f9e5348b64c518b8c2b4859",
+      "title": "情報モラル教育の充実",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369617.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:42d9eab0b1c5c06acd1e0ef613eb98d762f73c40",
+      "title": "小学校プログラミング教育",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1375607.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:e994be531a46dde6d7a35ebbe60fbfd2ba63be43",
+      "title": "中学校技術・家庭科 技術分野 情報の技術",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/technology/index.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:731931e1bcc6267ccfe172d1b4040efde3a044a2",
+      "title": "高等学校情報科に関する特設ページ",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1416746.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:219b8ac6328f859bf3d42c42871b754a52bca749",
+      "title": "StuDX Style",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01097.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:bec1c9017f5059992fdc2c03854d7fc00b73579b",
+      "title": "実証研究・調査研究",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370021.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:7ed9a631ea6d1c78b4e0af0fa243d768f9a32be9",
+      "title": "教員向けの指導資料等",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370022.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "会議資料"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:0a1b8dadb9715e1fd232484974512830d89e273e",
+      "title": "遠隔教育特例制度",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1420756_00001.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:e55156339f77d475acba0107b260063ba335c235",
+      "title": "教育の情報化に関する外部人材",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01004.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:41ce10119d3328592181d0c01a9db70aa867501e",
+      "title": "教員のICT活用指導力の向上",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369631.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:51c0abcb3d394043d7b55f15815f8c272fedb732",
+      "title": "学校のICT環境の整備（方針・計画）",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369635.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:fa7a3498a342a808f19d88da47a965e39878e3a6",
+      "title": "基金による1人1台端末の更新",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/mext_02624.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:afd4356aa11731206aad921f2bd7016445740bdf",
+      "title": "学校のネットワーク環境整備",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02734.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:0487911da9e68ae3ebae79462fa0ac1aa2a471ef",
+      "title": "学校における教育の情報化の実態等に関する調査",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370036.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:9fffc22f064769d2c9b3593969d47b9ac01eb50c",
+      "title": "教育情報セキュリティの確保",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1403098.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:6834379cf49831b9a9911d0b2728e5a477c7500b",
+      "title": "1人1台端末の年度更新",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01736.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:2e5c7e20279d61a4acb59405b39b6ba6123f893c",
+      "title": "端末利用に当たっての児童生徒の健康への配慮",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00070.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:a85e23b61255411d39757ad93dff1b3b071d43e9",
+      "title": "実証研究・調査研究",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369630.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:3fbb0e7867368d377b5d97b30b7a201c1cb5d325",
+      "title": "GIGAスクール構想の下での校務DXチェックリスト（令和5・6年度）",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02597.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:ea04f91403a3da38503227b87794929c3a1ecf27",
+      "title": "GIGAスクール構想の下での校務DXチェックリスト（令和7年度～）",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00085.html",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:dc6146c015ebd770a50de09f8f14c6bea1bea831",
+      "title": "次世代校務DX環境の整備",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1397369_00002.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:8448051fdb67e0bacb26c5ddadb56a0fb30fd56c",
+      "title": "校務StuDX Styleオンライン研修会",
+      "url": "https://www.mext.go.jp/a_menu/other/index_00011111_00001.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:c099e1b36ada1ec702b6f580eacfc19ab10eb2b4",
+      "title": "教育DX（デジタルトランスフォーメーション）の推進について",
+      "url": "https://www.mext.go.jp/a_menu/other/data_00008.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:f2d83f92d5fa8c72f258675b16d3a48d8cb2c1a4",
+      "title": "教育映像等審査制度",
+      "url": "https://www.mext.go.jp/a_menu/shougai/movie/main9_a1.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:588e446fe1a6d9b8e0fcc93f2aae1ea85178cf50",
+      "title": "ページの先頭に戻る",
+      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#top",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:7659a6267d4c86545610c500992631573ca0be4a",
+      "title": "文部科学省ホームページトップへ",
+      "url": "https://www.mext.go.jp/index.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.616+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sha1:5afa237a09133305fc14433f95ecc89766887cf1",
+      "title": "小学校、中学校、高等学校",
+      "url": "https://www.mext.go.jp/a_menu/01_c.htm",
+      "source": "文部科学省",
+      "publishedAt": "2026-12-23T10:51:36.615+09:00",
+      "tab": "MEXT",
+      "tags": [
+        "文科省"
+      ],
+      "score": 18
     },
     {
       "id": "sha1:b8cf86a1258d6d6b7efa67e6ce2485df51788d4e",
@@ -276,7 +846,7 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:be7a4549ecb89864c0340d4de26516a563b133fa",
@@ -289,7 +859,7 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:c8ba76bed76b3a8868df8b8e6266dbc602d154e8",
@@ -302,7 +872,7 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:d08c71814e0cf67d56cda3439b33981402acafe1",
@@ -315,7 +885,7 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:edf24abf101fd348a6d08072d8ccbcfc5fdc68cf",
@@ -328,7 +898,7 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:ffb2814a2d1da86893baaa90b6256be6cf4aedcb",
@@ -341,464 +911,18 @@
         "ITmedia",
         "エンタープライズ"
       ],
-      "score": 20
+      "score": 18
     },
     {
       "id": "sha1:48b8dea0769710d128d4a041a4c49c951b0f5813",
       "title": "日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
-      "source": "ITmedia AI+",
+      "source": "ITmedia エンタープライズ",
       "publishedAt": "2026-12-21T14:50:00.000+09:00",
-      "tab": "AI_LATEST",
+      "tab": "ICT",
       "tags": [
         "ITmedia",
-        "AI+",
-        "生成AI(最新)",
         "エンタープライズ"
-      ],
-      "score": 20
-    },
-    {
-      "id": "sha1:5afa237a09133305fc14433f95ecc89766887cf1",
-      "title": "小学校、中学校、高等学校",
-      "url": "https://www.mext.go.jp/a_menu/01_c.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:3306dbe1e7ab41cd3bfac9f6e13f20c925856eeb",
-      "title": "教育の情報化に関する方針等",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink1",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:7f03210c17b16249d2b3da3a93a314c87f1dcf24",
-      "title": "GIGAスクール構想",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink2",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:843632ce77d563ab21050c0904da07571160ebe7",
-      "title": "教科指導におけるICT活用",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink4",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:9e2144d6aad2a4bc962709fafad6b15a49252fab",
-      "title": "ICT環境整備・運用",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#inpageLink5",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:d2dbc8f727d73c04fb9af4551774a62b9abce683",
-      "title": "文部科学省サイト「教育の情報化の推進」をリニューアルしました。",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/mext_03259.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:51aaf1d851dfb7275b769c348a260a1c98ac381f",
-      "title": "学校教育の情報化の推進に関する法律",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1418577.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:3ff7b8bd8b76b7ef8d7caaa6263a69cbe63e4a86",
-      "title": "教育の情報化に関する手引き",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00117.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:817ca387a07cd94954416219b8efde93886e77d4",
-      "title": "検討会・有識者会議",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369607.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "会議資料"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:2a4e0711f85c5c17f39331532889fcc45fba2af4",
-      "title": "GIGAスクール構想について",
-      "url": "https://www.mext.go.jp/a_menu/other/index_00011111.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:da6e0ef99fb10c828dd2fb2ee37397113ac2c973",
-      "title": "情報活用能力の育成",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369615.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:0492df1f13eaad691f9e5348b64c518b8c2b4859",
-      "title": "情報モラル教育の充実",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369617.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:42d9eab0b1c5c06acd1e0ef613eb98d762f73c40",
-      "title": "小学校プログラミング教育",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1375607.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:e994be531a46dde6d7a35ebbe60fbfd2ba63be43",
-      "title": "中学校技術・家庭科 技術分野 情報の技術",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/technology/index.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:731931e1bcc6267ccfe172d1b4040efde3a044a2",
-      "title": "高等学校情報科に関する特設ページ",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1416746.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:219b8ac6328f859bf3d42c42871b754a52bca749",
-      "title": "StuDX Style",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01097.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:bec1c9017f5059992fdc2c03854d7fc00b73579b",
-      "title": "実証研究・調査研究",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370021.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:7ed9a631ea6d1c78b4e0af0fa243d768f9a32be9",
-      "title": "教員向けの指導資料等",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370022.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "会議資料"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:0a1b8dadb9715e1fd232484974512830d89e273e",
-      "title": "遠隔教育特例制度",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1420756_00001.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:e55156339f77d475acba0107b260063ba335c235",
-      "title": "教育の情報化に関する外部人材",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01004.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:41ce10119d3328592181d0c01a9db70aa867501e",
-      "title": "教員のICT活用指導力の向上",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369631.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:51c0abcb3d394043d7b55f15815f8c272fedb732",
-      "title": "学校のICT環境の整備（方針・計画）",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369635.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:fa7a3498a342a808f19d88da47a965e39878e3a6",
-      "title": "基金による1人1台端末の更新",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/mext_02624.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:afd4356aa11731206aad921f2bd7016445740bdf",
-      "title": "学校のネットワーク環境整備",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02734.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:0487911da9e68ae3ebae79462fa0ac1aa2a471ef",
-      "title": "学校における教育の情報化の実態等に関する調査",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1370036.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:9fffc22f064769d2c9b3593969d47b9ac01eb50c",
-      "title": "教育情報セキュリティの確保",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1403098.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:6834379cf49831b9a9911d0b2728e5a477c7500b",
-      "title": "1人1台端末の年度更新",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01736.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:2e5c7e20279d61a4acb59405b39b6ba6123f893c",
-      "title": "端末利用に当たっての児童生徒の健康への配慮",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00070.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:a85e23b61255411d39757ad93dff1b3b071d43e9",
-      "title": "実証研究・調査研究",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1369630.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:3fbb0e7867368d377b5d97b30b7a201c1cb5d325",
-      "title": "GIGAスクール構想の下での校務DXチェックリスト（令和5・6年度）",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02597.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:ea04f91403a3da38503227b87794929c3a1ecf27",
-      "title": "GIGAスクール構想の下での校務DXチェックリスト（令和7年度～）",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00085.html",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:dc6146c015ebd770a50de09f8f14c6bea1bea831",
-      "title": "次世代校務DX環境の整備",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/1397369_00002.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:8448051fdb67e0bacb26c5ddadb56a0fb30fd56c",
-      "title": "校務StuDX Styleオンライン研修会",
-      "url": "https://www.mext.go.jp/a_menu/other/index_00011111_00001.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:c099e1b36ada1ec702b6f580eacfc19ab10eb2b4",
-      "title": "教育DX（デジタルトランスフォーメーション）の推進について",
-      "url": "https://www.mext.go.jp/a_menu/other/data_00008.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:f2d83f92d5fa8c72f258675b16d3a48d8cb2c1a4",
-      "title": "教育映像等審査制度",
-      "url": "https://www.mext.go.jp/a_menu/shougai/movie/main9_a1.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:588e446fe1a6d9b8e0fcc93f2aae1ea85178cf50",
-      "title": "ページの先頭に戻る",
-      "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/index.htm#top",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
-      ],
-      "score": 18
-    },
-    {
-      "id": "sha1:7659a6267d4c86545610c500992631573ca0be4a",
-      "title": "文部科学省ホームページトップへ",
-      "url": "https://www.mext.go.jp/index.htm",
-      "source": "文部科学省",
-      "publishedAt": "2026-12-22T11:56:24.361+09:00",
-      "tab": "MEXT",
-      "tags": [
-        "文科省"
       ],
       "score": 18
     },
@@ -909,6 +1033,187 @@
       "score": 18
     },
     {
+      "id": "sha1:2a3ff2b38427102c4b2b2c12b3c458630c31121b",
+      "title": "身近な企業から解き明かす「経済を見る目」─都立新宿山吹高校で公認会計士と連携した「公共」の探究型授業を展開 - 日本教育新聞電子版 NIKKYOWEB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoUEJPNHVybmtQNGJlbHZKOGhTbGRXTnlDbDI5ZFg1UHJIY08tZ0FzSy04Qi1TYTQ2Y0cxaG5pTUtwa3EzVVVMMjdmX09Db3NvNGU0?oc=5",
+      "source": "Google News: 高校 情報I 授業 実践",
+      "publishedAt": "2026-12-22T12:03:03.000+09:00",
+      "tab": "INFO1",
+      "tags": [
+        "探究・PBL"
+      ],
+      "score": 17
+    },
+    {
+      "id": "sha1:0b2b1297c59b3be7bfab2e33df90ffb9b66cc9c7",
+      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T09:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:928351541367867f3d544261062c5cce3c176859",
+      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T08:39:45.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:8c47831d963a2c7fb09df69c8360e83cd53688f8",
+      "title": "問うべきは「AIを信頼できるか」ではない　AWS幹部らが語る、エージェント活用に必要な“発想の転換”",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T08:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:2c4e344ba80dc9bd3d52fdf3dcceb0bfb4ab6887",
+      "title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T07:01:37.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)",
+        "新モデル"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:9b0e90b9941b0793652f568469945e77c1f261d9",
+      "title": "「人間は作業禁止」の企業現る　「3つの仕事」以外はAIで　国内AI開発企業",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:c1240f93d10b62b687f54df6b69ea06373d5fd8c",
+      "title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:bd3562452be4a25f2914c252669cea5e8d251b6b",
+      "title": "データセンターのために「人工太陽」をつくるのか？　細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-23T07:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:7cb567640e652d6e3f9446f1c96be0385ebe9a2f",
+      "title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T14:06:28.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:e9d491569e89d51b97ab1ae95ac60964496645fd",
+      "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T13:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:0270add114c7487fb23d2ef28b626299a5e82641",
+      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T12:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:2e092a9aa2e30f40cf68c2070d1fffd09ed43dfb",
+      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T12:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
+      "id": "sha1:805fe0f9719173429ebda0dd11e2152b1cd8098a",
+      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T11:28:52.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
+      ],
+      "score": 16
+    },
+    {
       "id": "sha1:b7f1287c69656abc2ebc2ae52cb2d0e5bc366054",
       "title": "Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275",
@@ -919,250 +1224,6 @@
         "ITmedia",
         "AI+",
         "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:b9a06dba4a87a58d753a73e5b5e76f67f37d7108",
-      "title": "最近、流行りのMetaのAIエージェント「Muse」って何？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T10:38:41.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:e1a192186b9dd09cb497e4e5014f1d5e97b086f1",
-      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T10:31:26.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:8a84dcc5d228a69c341af59a34e703642f42a89e",
-      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T09:30:17.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:0e7e13cba33813b16a740b79032b8613d7c796e5",
-      "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T09:05:35.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:b6f9b164296674fe3225b10d23c75a7d655bb1ca",
-      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T08:50:14.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "新モデル"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:47d03010e1a2ee75281f516cd147d637a802e6f9",
-      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T08:48:55.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "新モデル"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:71618683a9054c0d537cd9386cbf1f097cd02911",
-      "title": "AI文字起こし「Notta」2日ぶり復旧　攻撃検知で一時停止　顧客データへの影響は「調査中」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T08:47:14.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:ed43de2d4e15219c0162798a78e522905ec435c3",
-      "title": "行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T08:30:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:d97fac9b113abd1202640cd0e50e1bbcd93ada3b",
-      "title": "「使い捨てアプリ」の時代が来る？　Microsoft「Copilot Code」から読み解く転換点",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T08:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "AIツール"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:eea61f70e38a08bdcc868f0549d1f1ba3db89b15",
-      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T07:16:42.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:5d44aa2ff93a0cbd33471a45d2103c6421afd823",
-      "title": "振込手数料95円でも「消耗戦になる」　三菱UFJが最後発で挑む、3メガ法人口座の争奪戦",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T07:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:cdc978350e26fe4c4f906cbbe55243075f889d16",
-      "title": "ClaudeからBoxを直接操作可能に　アクセス権限・ガバナンスはどうなる？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T07:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:f4ac9bd1297d9492a9e4ec60f8eab7a154e87634",
-      "title": "来年もソフトウェア開発を続けますか？　AIで職を離れる人、残って役割を変える人、燃え尽きを訴える人",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T05:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:4abcfe27aea459aa2029219323910f9f4fe162c0",
-      "title": "AIが「アイス販売を禁止せよ」と言う理由――相関と因果を混同する『AIの罠』",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T05:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:2357af69dbf5109bec72edfa82527c61d8039f53",
-      "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-21T19:59:24.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "新モデル"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:f67e7adefbea0720bc2b01278409fc2e8ec2f1fb",
-      "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-21T17:30:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "AIツール"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:6323362bfe46bba6694e6ef4ad50e20906d0416e",
-      "title": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-21T13:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ITmedia",
-        "AI+",
-        "生成AI(最新)",
-        "AIツール"
       ],
       "score": 16
     },
@@ -1380,340 +1441,179 @@
       "score": 16
     },
     {
-      "id": "sha1:0f99135a98b8d14f0d3912581d1682bd6aed5190",
-      "title": "アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T08:00:00.000+09:00",
+      "id": "sha1:bfe1884aba9d99f3ff18ba48feaf14a3e687a994",
+      "title": "ROKKAKU、AIとSNSを実践で学ぶオンライン講座「ソダテルくん」の提供開始 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUXlQcC1IZlRuek1DbjhDaHBPay1UQ3VZM3hrUEJwZU9EbXNsMzBRellwYXcxWTBlU0JLY21TQWxMSUhKM3liSnQ1XzFzU29WRUE?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-18T09:53:24.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ",
-        "DX"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 15
     },
     {
-      "id": "sha1:477477fbfe694d8d6956b3524b019d6b71e2eae1",
-      "title": "3段階で進むWindowsの「VBScript廃止」　Microsoftが示す移行手順とは",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news025.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T07:00:00.000+09:00",
+      "id": "sha1:f9dffbdba36d9ae1b7da00f8b5ab6fd298908473",
+      "title": "学研にほんごキャリアスクール、外国人材にビジネスマナーを教える講師養成講座開講・受講者募集中 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wbng2TDJha3RZQlpyX3dlbTFtM2swQTczTlQ4UDFET3M4aVhXcThNbFZ1c2FsamRkT1hURjd5MTZ0NHNfdDdkUWlwNk1Nc0ZSRFVmeg?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:42:53.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:1a0824cae960ec8870ab540cd1b193a3e8b16c0d",
-      "title": "NECの「AI社員」、4カ月で約200体に　AI自律型組織をどう統制している？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T07:00:00.000+09:00",
+      "id": "sha1:4bf022919772d46b22796416383db2b5f0ab91bb",
+      "title": "ワオ高校、2027年度新入学入試・「1月出願」受付がスタート - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xWERhdlZocVFjZTBmZEEyOEUtR3J4QUVESGRwWVZBeTRPb0YtaF9LNGxGLUJVVjFCQWNXU05aaGZHZmVWVWlmeFpXN0lIVnM?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:42:53.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:97ecb7dfbe3e1b173710a3deb1bf35e73c8a6dd1",
-      "title": "安く速くなるはずのAI開発　なぜ、見積もりが「昨年と変わらない」のか？",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T07:00:00.000+09:00",
+      "id": "sha1:b8479520e3f6f6712cf0577e75ff192ffa51e6c0",
+      "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を京都府福知山市で実施 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11ekwtZTAwQ0s3dzJWeGl4QTFIU1Utbno1S01OajUwNnhCNllnaTRhYkYybmlnTjNaZFk5dElvQkk2VHMzcXlCcFZ4R3ptMktEQVdCb2hn?oc=5",
+      "source": "Google News: 教育 生成AI 活用",
+      "publishedAt": "2026-12-23T09:42:53.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "教育委員会・自治体"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:b6e25b9703effb6aaa67917c114cf8df0071dcd5",
-      "title": "PC廃棄前のデータ消去、Windows 11標準機能で完結へ　「Cloud rebuild」実行前の注意点",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news024.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T07:00:00.000+09:00",
+      "id": "sha1:11655aeaab7d105b0e34e8ad533407bc7ebcf0b9",
+      "title": "TAC、国際セキュリティ資格「CompTIA CySA+（CS0-003）」Web模擬試験10%OFFキャンペーン実施 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zVndRWFR4MG9ITkk5azF3Vk5vRFRqR2hHcjlNaTkwMDlzR1hCZ2R3U1MxdGwxdnZ4T1N4NTY2bmJGMEZFTXMya2tSbTRTZ3dS?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:38:59.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:25491b831be43c1b2bfa62e7f46bb9a8557b7122",
-      "title": "2時間足らずで7回書き換わるマルウェア　正規更新を悪用した認証情報窃取、Microsoftが示す5つの対応",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news041.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-16T07:00:00.000+09:00",
+      "id": "sha1:9bd63cfe226a17a248ee9bd051edcb214175e8e3",
+      "title": "追手門学院大学、多機能型AIアドバイザー「OIDAI＋」半年で4592人が利用 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1TWFrV2czRmcwby01dHBVeVo0bVdXVk9WNDl4VW5YeVNvbDhZaWlRWjJxc0ZXdTdfYVF1c3Q0eHhSQmUwTkVxNktuT2t1RFhnWHEw?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:38:51.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:551e6149f347a625e0c11b227bad6f50756f41ba",
-      "title": "「さくらのSSL」のJPRS証明書が19日から失効　利用者が18日までにすべきこと",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news039.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-15T18:10:00.000+09:00",
+      "id": "sha1:61a94487f9f33c00fe5507e4084dbcbda7e985e2",
+      "title": "飛鳥未来高校グループ、在籍生徒数が2万5000人を突破 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6ckZyTFJyOFpablJDcXlYMkltQ1pCLWtQcmZ5YWZMUFFOSUNVOUE5ZllmZ3l4R3JrVHVrRndXWU5NaEdnWUU5WnlhUk5LOWM?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:38:47.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:935bab507f1e411a9802665115dff63b41301e12",
-      "title": "1Passwordに不正アクセス　18年使う筆者が「乗り換えない」理由と、本当に怖い点",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news004.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-15T12:00:00.000+09:00",
+      "id": "sha1:c6049455a51e59b3a2de2d5b764fdd6cff13f965",
+      "title": "ASTRAX代表が星の杜高校で「月面シティ開拓プロジェクト：月の土地を利用した月面コミュニティ」の講義実施 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TV1EtWENrOHZNNnhPd0RpT3BMSnFkQWVYcFRsLUo1NmEteUx2Ym5oUXR5ak9nRnhLZHhBZm5CWGlKUUVCNENvSGh3U3Z5M2ly?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-23T09:38:45.000+09:00",
       "tab": "ICT",
       "tags": [
-        "ITmedia",
-        "エンタープライズ",
-        "セキュリティ"
+        "ICT教育"
       ],
-      "score": 16
+      "score": 14
     },
     {
-      "id": "sha1:e95e49e6bc33e8db03d2962dd12bc733a4f063c8",
-      "title": "Windows Server 2016、1月12日で更新終了　有償延長（ESU）を使えない製品は【訂正あり】",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news035.html",
-      "source": "ITmedia エンタープライズ",
-      "publishedAt": "2026-12-15T12:00:00.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ITmedia",
-        "エンタープライズ"
-      ],
-      "score": 16
-    },
-    {
-      "id": "sha1:e0170c8fb6bcb8bd019c7cc7cefd758b8f5556f9",
-      "title": "あのRIZAPでもセキュリティにコミットできず……AIへの個人情報誤入力事件の後日談",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004248",
-      "source": "ITmedia AI+",
-      "publishedAt": "2026-12-22T07:00:00.000+09:00",
+      "id": "sha1:b1208ee0b191d6febf78b283266e34a7988161ae",
+      "title": "KAIST、授業ごとのAI活用指針を導入 口頭・討論型評価の拡大も検討 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNl9uTmJMazhXYU9SeVhKeEtGYzRfeTJrcnZUeG5yTzIyVHRGM3lLTVZmMlpjV2thYnNwcEc2ZDBaUWkwa25FSlN5OHFKYjhFbTlVZmxTRmxaWUFGcEJ6a1lvS28xZndMZXpWanlVWk9jR29fVENJYnBqT0g1QllTT1AxZmZBQnJwb28zWlRpQnB3Nl9YclYxaFFMZWdGVkVPWmhuZUN5aTR6cldRWkwzNVhVc19HZVd1MWpSSEs5Y09OU3RIQk52SXpJSllXeW8wRkUzTFlpSjhmdE5EZkFDaE1YSklieUJOaWMw?oc=5",
+      "source": "Google News: 教育 生成AI 活用",
+      "publishedAt": "2026-12-23T09:31:31.000+09:00",
       "tab": "AI_EDU",
+      "tags": [
+        "活用事例",
+        "ガイドライン"
+      ],
+      "score": 14
+    },
+    {
+      "id": "sha1:387a82e6d81f46a171a8ff676ae568822bbf63fe",
+      "title": "首都圏の中学入試実施校、授業での生成AI活用が72％に 4年間で3倍超、校務活用は86.7％〜ONETES調査から - 教育家庭新聞社",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfb0c3NG5pbnhTVXkyWHdJYnFIRzMtUEtmOFI5WG5QUmd1SWFxYXZ4REdZZXhNUHA3RUhVakdER3U5MDJ3MUFFY2dNa3VzME95LS1Z?oc=5",
+      "source": "Google News: 校務 生成AI",
+      "publishedAt": "2026-12-23T07:08:09.000+09:00",
+      "tab": "AI_EDU",
+      "tags": [
+        "活用事例",
+        "校務",
+        "研修"
+      ],
+      "score": 14
+    },
+    {
+      "id": "sha1:b63e28c706c0a5aa9b31754186aa9ffa2468a5f6",
+      "title": "12月26日～27日、鳴門教育大学で「Edu AX/DX Conference 2026」がハイブリッド形式で開催：教育とICT Online - 日経BP",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nNjh1a0RxdHdYV2xtdVJvSmFwMGhqVVhDZWMtTGdVLU84ZEMyMnBGSEMwaWlpYWJweE9MMU9Oc29KMlVTeEZnZnR2aDk5bWtDR3BqNGpZLXJFczU2Z21xb2lrd3dMOEVQZG5BNG9BMUtvdw?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T22:17:52.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育",
+        "校務DX"
+      ],
+      "score": 14
+    },
+    {
+      "id": "sha1:76a411ed14eacfeefb060a705f9505fd300d37b4",
+      "title": "『校務システム、全区市町村で共通化 都内小・中学校 教員５万人が利用』が3位にランクイン 記事ランキング 2026年12月14日～12月20日 - 日本教育新聞電子版 NIKKYOWEB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12d3hPZHdybGJSVWJkbkxVRWY4anVqRWI2UnFtczVXRkNsZk9EU09wMXJyUWhPc19DM3JFR2lXU2ZydmhRN3hiVW9hbFZfbU14TEUw?oc=5",
+      "source": "Google News: 教育委員会 校務DX",
+      "publishedAt": "2026-12-22T12:00:59.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "校務DX",
+        "教育委員会・自治体"
+      ],
+      "score": 14
+    },
+    {
+      "id": "sha1:e1a192186b9dd09cb497e4e5014f1d5e97b086f1",
+      "title": "Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T10:31:26.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
         "ITmedia",
         "AI+",
-        "生成AI(教育)",
-        "個人情報"
-      ],
-      "score": 15
-    },
-    {
-      "id": "sha1:a8eeb7d5e5ebbd38614f950a83f9dd037bba7454",
-      "title": "「校務の1丁目1番地は授業」――AIを校務に生かすみどりの学園義務教育学校：教育とICT Online - 日経BP",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWYWt1UDR0eG5FMm1tc1Rpb0dxVnM2UGxKVUFnSjlra0VLUWEtMVpJcEtPc1RxNjNVdEJpS2xVRGFHMHZaeVIwa0tIMWFGX3pIb3BUQ2lhR0pHNDkwV2dyaHdWT0VNRzhyTEd4d2EtNGtzUQ?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-15T20:48:16.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "校務DX"
-      ],
-      "score": 15
-    },
-    {
-      "id": "sha1:443c941a393d96434adf36341af418239f5cc68e",
-      "title": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HWEFpemJaMk1reEVNR1RWOHV5Rm10aHpLSmZXcjdBMnJ2bUt6TThKTjdPamNITE0yVjdSTV96WklmeVFvamZKZkZIQi1GV0Jkb285MFRSTFA?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:29:28.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "GIGA"
+        "生成AI(最新)"
       ],
       "score": 14
     },
     {
-      "id": "sha1:91a12bb5fd1d7137b647c59f6830ea5487069bf4",
-      "title": "有料講座に求める価値は「学習効率」利用理由・利用後のメリットともに約半数が重視 =パセリ調べ= - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWXBQQkZmSTRQdVVxcDJQVmdrSXVWMVpEdDhFaUpTaW1SUjk2Rk03emIxVEprOERUZUlxX3pady1LMFIyNW9XVHFQeFRyaWhYTFVv?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:29:28.000+09:00",
-      "tab": "ICT",
+      "id": "sha1:8a84dcc5d228a69c341af59a34e703642f42a89e",
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271",
+      "source": "ITmedia AI+",
+      "publishedAt": "2026-12-22T09:30:17.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:0c8a6a55a359718a7076b417d5fe71c521f0f97f",
-      "title": "目白大学、氷野善寛教授開発の「ONDOKU Studio」が日本e-Learning大賞で受賞 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vNUhkTGlnUFhzalVUTmlEVWg2SnRtRE1kdXFZU3BfUEd4N0UyVUgwcjh5c0Z5UnNQZXFNc3FzMklGbUVZYjhLcDJXYkdlUndm?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:26:30.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:ea153b746b8de9d6ac17aeb60c077a0fae92a37c",
-      "title": "ラグザス、プログラミングスクール「Ninja Code」でクリスマスキャンペーン開催 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXT01kVDB5YTJ1REVnUVNJM0NtRGxmYjRNLS11MFRzZ1V3N0VUeW5BSHZ3NzQ3Q0N0X3lMaTdxUkRJMjNvemNNeFlsMzJrdmR6MWJWdg?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:51e28d65124aa40122514b6017d47abd013ae56d",
-      "title": "月刊「先端教育」、高校教育を考える「教育構想サミット2027・春」2月3日開催 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaQnN6UElyOTRkaUtRaUdWMC1EZzZVNnpVZmxGLW56UTdLOU56R201cjNTbmdpU1lHWTBBWkxTajU5dkRvd05xdmR2NlhtVm5ZSXdKMEtUdw?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:790b832e14fe59e4c7b0c26e1b65c5a7c657199f",
-      "title": "「ラインズの軌跡～社員の声でたどる、これまでとこれから～」で3本の記事公開 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rT1hsLTJmY09raTJfYlpYcnltUDRiRzJnVDFTX0xLNW4wRWFZZ3FQdnpSV1lrcWNiOE9NSFM2RXlyZU5EV2RQSm5OOVM1Q0pYTXZBZi1hMA?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:ce4055d4539deff2784def0833797170780b9121",
-      "title": "飼い主が犬との暮らしをオンラインで学ぶ「飼い主の学校」、紹介アニメ公開 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RbWM2VDUxUlNqeGkyYWZMcUlUVlBBZnM4Z0daYWdBXzdSNTFYWHB0OUtmUjhiV3lyb25kUzJoWnVNb184WmlmWmRMZ3RaRDFEdUR0dFNR?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:eed538476860230a0b5c672b60e38459a6475b1c",
-      "title": "最難関大学受験専門塾「厚胤塾」、公式YouTubeチャンネルで合格体験記インタビュー動画配信開始 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMTRUTW5YX2h1NmhCTS1vLXgwTjRZcEFQaVBoNllMSDB5NFlhMG5GNXRxOFVvMU52N3hXbGZrVTVHVFpCNXNFYlhfS0FKbUR0Q1NfZURPNHdQQQ?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "LMS・学習基盤"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:9e5d4c4cf3280a25800f6d06c01c5b3257465bf9",
-      "title": "ベーシックと順天堂大学、高度遠隔手術教育システムの共同研究 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85eWl1WjRiQ1Z0SVlCRmx6M1BaQUZaNmFkWjQ1MEpObFI0WEtUaXp2VWx0NldOTTdBdmY1UTg0eWdROTlEUFhpczVGRDJCbTg?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:7d4bd6bfc764f64b2c8cfddd7c646578fdcc9554",
-      "title": "小中学生向けの無料しごと図鑑「ミライ図鑑」が冬休み特集と「みんなでクイズ」など公開 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WS3pSTzNvUG9yMHk0UFNPNXFUa0EyNUhFTDRkV2pNNWtIak1Ub1ZvNGZNSmlLS1ZlZks5YnptanRHdmNLbjc3bVBaVHZsV1AyMlFxS1BYNA?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:24:27.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:efe8e144cbcf524408e558b1a1fc6233c79f1cb8",
-      "title": "富士ソフト、教育メタバース「FAMcampus」データ活用による不登校支援モデル検証 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Gc0VfNDl3S1hkZGVVcEFfNGczRi1LOXNyazk2VEtkaWhWWXB6a0RsZXBKUWxTY0tPUEVFUi1FTGNxS2pzM0xOQldaTVY?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T10:19:43.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:5ce58d90097bc3974800c98318fe60bf4bd0b871",
-      "title": "ICTと施設、一体整備へ 中教審WG議論始まる 情報教育の充実見据え - 日本教育新聞電子版 NIKKYOWEB",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsbm1jYnVoWGl5bXQ4LUlwbUxnNXhXaGNHdE1jeWNzTldicjh0ZEJWektuY3c2cVBzamJlUExwbG1FNW8zLU5Sc0gtaTJWZFA4SFZZ?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-22T00:26:48.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:9336bcc192751d423060751a82d6a97b25493bb7",
-      "title": "ライオン事務器、GIGAスクール端末更新一巡で営業利益25.6％減を見込む - Tokyo Brief",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFNKcE1McFczaEtwakRqeXI5OHJuMXdPOHZ2Z3hSanJHQ3FGckpCM2hGbzVZX0ZpX2RPUGpoZlR1UGtDN2JsNHZ4X3htdXA2QlNXbzNhMG9CdDJ0MWVWOUs5SDBITm5kVzJnRmtNSkk2d3pSb2p6blBFN1FNZFJLeDFiZjBWZjY3bnpzeWV5NXdwSkhsbEZV?oc=5",
-      "source": "Google News: GIGAスクール 端末 更新",
-      "publishedAt": "2026-12-21T20:01:36.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "GIGA"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:28b25a3e2c240bb0151ffe1420d30d52435289aa",
-      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト - リセマム",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T18:15:03.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:8697696bdb1781ee61ea117e94319a5b4c895f24",
-      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト 1枚目の写真・画像 - リセマム",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWDc5QVFvY0FDMGROdmpYZ1FBWjlnVFo2WHdVQ0d1cnlfYllnSkpVX1Ywd0NqNDVsVlVMOG5laUZfYUl4NWtfMVNCTTlpOUhEVGNFZXpRTmw0SVZRUTJFVmllTGRmTVBpbkpYZ2tibkpzeEU?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T18:15:03.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 14
-    },
-    {
-      "id": "sha1:3e6cd3adcfd8904f42f78e3614bee887b3a9320d",
-      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学 1枚目の写真・画像 - リセマム",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UcGp6X1BHNjhrcHNKVzBwUVd4VUlYWTNlMmg3Tzk1RzhhYlJZZkM0SjVFbFBzSmpsaUxoMmJqMFg5MzZWZW9EcjlaMVJtemtLSldjU05WclJ2U19FLUl6MmZ3aXZkU3dWd1g3MG42cElXT0E?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T12:15:08.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
+        "ITmedia",
+        "AI+",
+        "生成AI(最新)"
       ],
       "score": 14
     },
@@ -1728,6 +1628,259 @@
         "情報デザイン"
       ],
       "score": 13
+    },
+    {
+      "id": "sha1:443c941a393d96434adf36341af418239f5cc68e",
+      "title": "アンケート依頼「学校現場の『いま』を探る：端末利活用と生成AI活用アンケート」 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HWEFpemJaMk1reEVNR1RWOHV5Rm10aHpLSmZXcjdBMnJ2bUt6TThKTjdPamNITE0yVjdSTV96WklmeVFvamZKZkZIQi1GV0Jkb285MFRSTFA?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:29:28.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "GIGA"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:efe8e144cbcf524408e558b1a1fc6233c79f1cb8",
+      "title": "富士ソフト、教育メタバース「FAMcampus」データ活用による不登校支援モデル検証 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Gc0VfNDl3S1hkZGVVcEFfNGczRi1LOXNyazk2VEtkaWhWWXB6a0RsZXBKUWxTY0tPUEVFUi1FTGNxS2pzM0xOQldaTVY?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:29:28.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:91a12bb5fd1d7137b647c59f6830ea5487069bf4",
+      "title": "有料講座に求める価値は「学習効率」利用理由・利用後のメリットともに約半数が重視 =パセリ調べ= - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRWXBQQkZmSTRQdVVxcDJQVmdrSXVWMVpEdDhFaUpTaW1SUjk2Rk03emIxVEprOERUZUlxX3pady1LMFIyNW9XVHFQeFRyaWhYTFVv?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:29:28.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:0c8a6a55a359718a7076b417d5fe71c521f0f97f",
+      "title": "目白大学、氷野善寛教授開発の「ONDOKU Studio」が日本e-Learning大賞で受賞 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vNUhkTGlnUFhzalVUTmlEVWg2SnRtRE1kdXFZU3BfUEd4N0UyVUgwcjh5c0Z5UnNQZXFNc3FzMklGbUVZYjhLcDJXYkdlUndm?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:26:30.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:51e28d65124aa40122514b6017d47abd013ae56d",
+      "title": "月刊「先端教育」、高校教育を考える「教育構想サミット2027・春」2月3日開催 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaQnN6UElyOTRkaUtRaUdWMC1EZzZVNnpVZmxGLW56UTdLOU56R201cjNTbmdpU1lHWTBBWkxTajU5dkRvd05xdmR2NlhtVm5ZSXdKMEtUdw?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:ea153b746b8de9d6ac17aeb60c077a0fae92a37c",
+      "title": "ラグザス、プログラミングスクール「Ninja Code」でクリスマスキャンペーン開催 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXT01kVDB5YTJ1REVnUVNJM0NtRGxmYjRNLS11MFRzZ1V3N0VUeW5BSHZ3NzQ3Q0N0X3lMaTdxUkRJMjNvemNNeFlsMzJrdmR6MWJWdg?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:f2008877c51d1a1f521e4a924ec8833bf040b99f",
+      "title": "ASOLAB.、諏訪実業高等学校でドローン安全体験学習を実施 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oRHVXX19HaTkwdF9JMFNBcHlOemlsc1l1eFVpMUpTTi1MVXlEaGxFZmZobkstN1NUbHhiZ2g2bmNRVlN0RDZMM1pjM2t1cGRj?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:790b832e14fe59e4c7b0c26e1b65c5a7c657199f",
+      "title": "「ラインズの軌跡～社員の声でたどる、これまでとこれから～」で3本の記事公開 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rT1hsLTJmY09raTJfYlpYcnltUDRiRzJnVDFTX0xLNW4wRWFZZ3FQdnpSV1lrcWNiOE9NSFM2RXlyZU5EV2RQSm5OOVM1Q0pYTXZBZi1hMA?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:ce4055d4539deff2784def0833797170780b9121",
+      "title": "飼い主が犬との暮らしをオンラインで学ぶ「飼い主の学校」、紹介アニメ公開 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RbWM2VDUxUlNqeGkyYWZMcUlUVlBBZnM4Z0daYWdBXzdSNTFYWHB0OUtmUjhiV3lyb25kUzJoWnVNb184WmlmWmRMZ3RaRDFEdUR0dFNR?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:eed538476860230a0b5c672b60e38459a6475b1c",
+      "title": "最難関大学受験専門塾「厚胤塾」、公式YouTubeチャンネルで合格体験記インタビュー動画配信開始 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMTRUTW5YX2h1NmhCTS1vLXgwTjRZcEFQaVBoNllMSDB5NFlhMG5GNXRxOFVvMU52N3hXbGZrVTVHVFpCNXNFYlhfS0FKbUR0Q1NfZURPNHdQQQ?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "LMS・学習基盤"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:9e5d4c4cf3280a25800f6d06c01c5b3257465bf9",
+      "title": "ベーシックと順天堂大学、高度遠隔手術教育システムの共同研究 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85eWl1WjRiQ1Z0SVlCRmx6M1BaQUZaNmFkWjQ1MEpObFI0WEtUaXp2VWx0NldOTTdBdmY1UTg0eWdROTlEUFhpczVGRDJCbTg?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:7d4bd6bfc764f64b2c8cfddd7c646578fdcc9554",
+      "title": "小中学生向けの無料しごと図鑑「ミライ図鑑」が冬休み特集と「みんなでクイズ」など公開 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WS3pSTzNvUG9yMHk0UFNPNXFUa0EyNUhFTDRkV2pNNWtIak1Ub1ZvNGZNSmlLS1ZlZks5YnptanRHdmNLbjc3bVBaVHZsV1AyMlFxS1BYNA?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:193686fdbd9d57bba446af784388929f31ebf776",
+      "title": "TAC、USCPA受験オンラインセミナー「短期合格の秘訣は2つ！TAC総合本科生の魅力公開」26日開催 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81bGE0cC1ORmlNSlR0d1pGMXQ3Y1VVbUtNT2JOb3VrcW1udzVZa3E1c1JTVWZZRGdPaEFFQ2tPMzMzLUlqNl8wMU1MX1JvZmpv?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T10:24:27.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:3ed155d42e486c1df62431e6f1f2cd5089284b90",
+      "title": "【AXIES2026】AI人材育成からフィジカルAI研究まで…東京大学×AIロボット協会×Wasabi - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEYlZsUzVFT2Zfbnk2YkQxQWNKaXlTY1YtVWZWaW9YdDdEN1ZTd2FoazFtSDNtZEMzSW9zVGRPMU1kWURROHlYU0U1U2RtOGNzRmItNnRockpsT19URGxIZzV0c2w4UQ?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T09:15:03.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:5bea08fc42d65c49c55403a49c96d1398da83d2a",
+      "title": "【AXIES2026】AI人材育成からフィジカルAI研究まで…東京大学×AIロボット協会×Wasabi 1枚目の写真・画像 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qX3ZobkctTlpmY1pYakI4TnlQY0pmbzAwVmlBUGd2TDBnMlItQWVnd1NzRU1mSlA2TEdTc2QxMG16eGxFQjUxUVk1bTd2MG9reFVuVEM5TE1SSzYySDNaN09TWUxPdk8yUUV0a2JYYnFUSUk?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T09:15:03.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:5ce58d90097bc3974800c98318fe60bf4bd0b871",
+      "title": "ICTと施設、一体整備へ 中教審WG議論始まる 情報教育の充実見据え - 日本教育新聞電子版 NIKKYOWEB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsbm1jYnVoWGl5bXQ4LUlwbUxnNXhXaGNHdE1jeWNzTldicjh0ZEJWektuY3c2cVBzamJlUExwbG1FNW8zLU5Sc0gtaTJWZFA4SFZZ?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-22T00:26:48.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:9336bcc192751d423060751a82d6a97b25493bb7",
+      "title": "ライオン事務器、GIGAスクール端末更新一巡で営業利益25.6％減を見込む - Tokyo Brief",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFNKcE1McFczaEtwakRqeXI5OHJuMXdPOHZ2Z3hSanJHQ3FGckpCM2hGbzVZX0ZpX2RPUGpoZlR1UGtDN2JsNHZ4X3htdXA2QlNXbzNhMG9CdDJ0MWVWOUs5SDBITm5kVzJnRmtNSkk2d3pSb2p6blBFN1FNZFJLeDFiZjBWZjY3bnpzeWV5NXdwSkhsbEZV?oc=5",
+      "source": "Google News: GIGAスクール 端末 更新",
+      "publishedAt": "2026-12-21T20:01:36.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "GIGA"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:28b25a3e2c240bb0151ffe1420d30d52435289aa",
+      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIMDNzczFDV2xuZ2JIaVphV3c4cXNsbG0zaTR2eUZYcmZmNm55SC1OMEttUml5TEJBV1RVSEFZQlA4ZWhGbHF0ZlZSZzdaTVVzMXRqOW5uVXJPVDVHQlhMcU93MUlCQQ?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-21T18:15:03.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:1ebab3ea9aec800158acd0f3030c5212045407a1",
+      "title": "【AXIES2026】生成AI時代の大学ICT基盤を議論…日本マイクロソフト 5枚目の写真・画像 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeW1hSEJIZmMyLWxwOFI1c2c0TFRYdFZwZWQ0aENzSnBSWkxkbnpQWTdiV014eEl2MjRFRUdhekEtNm80ekd6NUZKRE90OXItNlJ4YmNDTDdFMUFLX3BQNlhtckhiU3Zzek5xNjlFTDNKVFU?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-21T18:15:03.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:eb79220fd2455cbe457ecc684deda1a66c355491",
+      "title": "教職員に公用スマホ貸与 東京・千代田区教委 校務DXを推進 - 日本教育新聞電子版 NIKKYOWEB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00eEc4TEJybkdzV1huekhvSVB3WTJWSG9PQmlKeVpDdVp2ZFFxemtVdGduQW9LdzRuelQ0cV9ESkZsY0VtUmZiem5pX1dWam9jZkRN?oc=5",
+      "source": "Google News: 教育委員会 校務DX",
+      "publishedAt": "2026-12-21T17:00:00.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "校務DX",
+        "教育委員会・自治体"
+      ],
+      "score": 12
+    },
+    {
+      "id": "sha1:3e6cd3adcfd8904f42f78e3614bee887b3a9320d",
+      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学 1枚目の写真・画像 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UcGp6X1BHNjhrcHNKVzBwUVd4VUlYWTNlMmg3Tzk1RzhhYlJZZkM0SjVFbFBzSmpsaUxoMmJqMFg5MzZWZW9EcjlaMVJtemtLSldjU05WclJ2U19FLUl6MmZ3aXZkU3dWd1g3MG42cElXT0E?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-21T12:15:08.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
+      ],
+      "score": 12
     },
     {
       "id": "sha1:e66642911fd612cf36041063caf96bdf77069398",
@@ -1745,7 +1898,7 @@
       "id": "sha1:89431e48dc7e5435c41ef12a29e704061344b946",
       "title": "iPadでWindows校務環境を実現…瀬戸市教育委員会の試み - リセマム",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yTF9WR016TzFPTy1XVy1xNTBSWk1FSF96UldjcU41RmlFUlBHWE1aa2RtZWRWNXJwRERVeDduMUVvb1NZTklHX0hBM2pNRjlrVDB1aUQyWE9BVUU0RHJ3aDRLc2hYZw?oc=5",
-      "source": "Google News: ICT教育 学校",
+      "source": "Google News: 教育委員会 校務DX",
       "publishedAt": "2026-12-21T10:45:02.000+09:00",
       "tab": "ICT",
       "tags": [
@@ -1760,42 +1913,6 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56MDlmTWdVN1dqakt1R0pVSDVLTngxRWVFNWZBMkJnVFdrMnRCUHUteXBkWTY3b0VBUXhzUzRyY2JVb3dxSDc4T3Jiczg?oc=5",
       "source": "Google News: 教育 生成AI 活用",
       "publishedAt": "2026-12-21T09:55:46.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 12
-    },
-    {
-      "id": "sha1:a63898701ff359e7ae602637e0b83afef2b494e7",
-      "title": "チエル、「InterCLASS Console Support」Ver.4.3 年度更新の作業と運用の見直しを支援 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hTy1QdTNQVHFQeEdfV1d2NFlPTWZGcEJZZUNMMHNrYnA1QlAwZGR6WFdDMUhFUGNDVEtHdy1yQlVRY2pub3J4X3l3WEpubkMzRXBkcg?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T09:50:45.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 12
-    },
-    {
-      "id": "sha1:465e600c3dfa96ee95a1933359d37a6fc77915e4",
-      "title": "四谷学院、高校2年生対象の「合格準備講座」を2027年1月に開講 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRnVDdGNOVGlFRXBSeVlKWHhwQS1tSXN4bGJIVmFVTmxWZW1Hei04bk1idnFTUzJhcjlmZ0JyemFsSEtBOVFMamtyUXZqYVA2WnI1ZWNCQVZIUQ?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T09:50:45.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "ICT教育"
-      ],
-      "score": 12
-    },
-    {
-      "id": "sha1:bfcbbb808af1f647f6bcf3b770648e3b47e273ac",
-      "title": "うるる、「えんアルバム」にAIが園児の登場回数を自動集計する新機能「登場回数チェック」 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4UjVoY2xYNk5ZeFdPQnVOQ0wzZHdGZHQwRGwwZ0JEU1RnRFFrenMwbmhHVWpCM2pncTJUNnc5S0JIWFRFbUdUeDRvNlB0WWM?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-21T09:50:45.000+09:00",
       "tab": "ICT",
       "tags": [
         "ICT教育"
@@ -1829,41 +1946,172 @@
       "score": 12
     },
     {
-      "id": "sha1:b30229d66cbbd40c3bb36e06e816d27c6166b3e9",
-      "title": "すると開発サーバーが起動し、実際のアプリが無限キャンバスにリアルタイムで表示されます。 - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBicWxVeFRtUW5tQ0xpTlJ2T0p2RW4tb2ozeXlyclRmdmt5alBvV3k0Nkx0Mk9UaEUxYjVpcmt0QWUwTmJIR1l1SUIxTlE1d091Zi14TQ?oc=5",
+      "id": "sha1:39101cf2e1e2102cd06b769380c57886ba96630d",
+      "title": "Earendil、AIエージェント向けOS「Pi Roam」のα版公開 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejduOUczME02U21QQnhpRldFYVdjSjdyRk9abzJ2N29yVUxRWTA0d0h0aWZJeWNSRy1HaEtjN0t4TmdsNnVZa1lXQlpvUzZCb1QxWG5NamhIWXc3bEVPbmVjRmJYdEUtelJ6N3VfeHRvZXg5MGlyS2VDZFNIYWEzcmd3?oc=5",
       "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-20T18:00:00.000+09:00",
-      "tab": "ICT",
+      "publishedAt": "2026-12-23T09:22:04.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "GIGA"
+        "AIツール"
       ],
-      "score": 12
+      "score": 10
     },
     {
-      "id": "sha1:da0422ad9994bb0a85a6d63c8302ea0ad87a7515",
-      "title": "にとう泰明【新宿区・教育】年間562万件の押印を削減へ！都内62自治体で校務DX - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xWW5zS2tGc3kzRW5sUVBXWDJlRm9zdmlKZVJUVGdiVHZNclczdUFnLWJKa2FtMGc4eDZwZndKWnRjaHBGeFVFYzlESlhyN1V1d1VPdS1uYU5tNWtzUTRv?oc=5",
-      "source": "Google News: 校務DX 学校",
-      "publishedAt": "2026-12-20T07:15:12.000+09:00",
-      "tab": "ICT",
-      "tags": [
-        "校務DX",
-        "教育委員会・自治体"
-      ],
-      "score": 12
-    },
-    {
-      "id": "sha1:1b225599e079f1cc2070553a91d15197297387ff",
-      "title": "仕事で使える生成AI実践講座（全4回） ～ChatGPT・Gemini・Copilot・Claudeで学ぶ業務フロー改善術～ - CREATIVE VILLAGE",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYXRfb1UtcnZXM3Y3VEdhZndlcGlKTlpPNDlmNlI4enlSU0NYV25pVkdEZkoxalpmWndMMnp4YW9XOW1ZVEo4RnlEa296YzBCXzFaYVZEN210RjBtdDRHV29HV3M3cWEzWHJqOA?oc=5",
+      "id": "sha1:b5c0cb43a9395d751ee42d9d4c592e4eaecef56e",
+      "title": "ヤマガタＡＩ仕事術（23）イラスト作成［下］ 修正は「ここ」を明確に - 山形新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wd0JrX3hidlZudDZ3N2t6UGp3cXFiX2ZVWFJIV2dfSFE4M1JXVzhBODRXUGlHcTAzbkY0aVEzM2E5RWFYR3FrZV9ZakFxYUx0ZlJ3dGVVY2Z0SjZRbk5zMGQxaDdxNlNEejFLR1NUQQ?oc=5",
       "source": "Google News: 生成AI 仕事術",
-      "publishedAt": "2026-12-18T13:34:30.000+09:00",
+      "publishedAt": "2026-12-23T08:52:00.000+09:00",
       "tab": "AI_LATEST",
       "tags": [
         "ワークフロー"
       ],
-      "score": 11
+      "score": 10
+    },
+    {
+      "id": "sha1:889b88abe382cbce93918267632239732a7ffbd7",
+      "title": "人気タスク管理アプリ「Things 3」がChatGPTやClaudeと連携可能に — 自然言語でタスクを操作するAIエージェント時代が日常ツールにも - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TMUNZMjQ5REFob2gxOWVKY3NmaEpsY25iMVV3ZXlQVC1GbDNjZ1hlQWtjcGhxUTJPZDloeXRlTXRyLVYwOWM0NG9SODBxY1k0YnlsRC0yTDhfUTdqbVF6VDgxMFk2YUptczNzRlVR?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-23T08:37:10.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:402d9f4df036206b48181b9c8ca8d4d1cce83194",
+      "title": "そのAIエージェント本番投入ちょっと待った 管理ツール導入率はわずか2％、そのままでいいの？：野放しAIのリスク - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rdEp6eE9PdlhTU0xuYno5OXk4MmM2eDh4Tkltc1FuVEE2dkxjZG1yUHdHVFZ6cUFnNC1odGhITUNCUWs4dTNMUHpSY29odkljZXZaMTJ1Wl9iVlJncFJtUzRfbTAwUEZ5WjhuNzgyLXhRdw?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-23T05:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:12c40c6a87f712c6aa5eaefdb12bcacb9fd20b2b",
+      "title": "米大手銀行にAIエージェント攻撃、中国の関与を疑う見方が浮上 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KTTFWTVNyS3A5eGRldnhDU0h3YVhXR0prVGdxWGtDUEFvclhEdkxWdUY4aTllSXVNTHJ0WlNrQ29LOE9YLTU2YW1yMEstQkVJMHFxMUsyLTBsNFJXZGVXMGQxMl9LQ25VaHo5ZUNraTdJOGVKa2Z4Umk0OHAxb0E?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-23T04:28:25.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:013c271fb71fad1cdedab0b7baf8f6d0c2a0b62c",
+      "title": "HexStrike AIはClaudeに150のハッキングツールを渡すがサーバーはパスワードなし - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZHVKMFJFUVBXQnREX1ZzUWJIUkcxaVI4ZUdhdkJILXdHdGlZS2d3V21HUWkxQ1RmTFkwMkJkSkFiWXV4NFlGQmFSTGtmRWhIUXZmMnNuUVFRek41LWx3UnVmcVhmbjYwTzQ2ZVJLZmdZYmxmdlE2WUNPSjlzeUYtSlEwMk51RnFwSTg5ZFJR?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-23T04:10:15.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:7afb84e5696af26ba7e82e51d875d41be0c6133b",
+      "title": "Anthropic、R&D自動化が経営層レベルに達する中、AIエージェントへの支出が100倍に増加したと報告 - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRDRBTFp0Z2RkUGRTTzJfNUpZazBpY0o5VFZqSHdCMnEtQlFiX0hXMjZNRlczeUw3OUZlUzhqdVVyNzNjVlNmSHJGbHhPTUFfUW9FZWJJSEU0ZkhvRHlWVFJpTTJVUTJyUzJ3aVJjM0hsUERqbTFyQUJCNUxGak5RWjFRa18xajJkUHpHVkZuZEU2bDZ0V3Fwc0V2a2tKVi1RLUp4MVVkaXZzZ3RqSlFsWThHVlVubzdmTVB4OE94VmRMem1iOWI5NkoyWmVzS05VNjVwVlQ4UkFxR3R3cUZpTXFkYw?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T20:31:37.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:2d6b6b11de940310de10f135eac8d157bd0b4f45",
+      "title": "Financial DatasetsのVirat Singh氏に聞く、AIエージェントへのデータ販売 | S3E24｜The Hedgineer Podcast - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bGhEN2pmNHJBSzNWSHpGZE15UU5DdmlXTTVuNlB2MzgxU2N0djhWWjZwT3JMc0ZGMEVpNTcwVDI4UzY5VjFEcllvbFFhYWlwX3dLLWtlSGIwRUZtQlE?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T20:00:23.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:f24ba767da52f1c90dce80dc83172d07eb9bc625",
+      "title": "実演3本立て！Google Workspace Studioで外部ツールまで自動化するAIエージェント活用｜AI博覧会 Osaka 2027｜1/20-21 - AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSMUt3REUxNUpDMk9Bb29OX2RxMThRVVlqelUzUlQ2MG9MRkZlMG5ZT3FvTWUyWWNGc0dMaU9tX2Q5WE8tX1ZDVjBZa3hWRTJHbWNlTHJiR3VNdHZXSGNOOHY4VQ?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T18:18:21.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:eee427a06db10f1a05ac7924d6a01e525c6a4b64",
+      "title": "MiniMax、中国のEDA企業4社と提携 AIエージェントによる自律的なチップ設計を模索 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HRExGeUZwQTdUamlLc010eTBLeVZkMmhIVTBHU0RvY0FBMS1Sd05uVHhMdFRBU003SHcxeThCYWNjWmZ4U1lYS0QzX2JaMkdwOGQ3SE5rZGo2dUwtQVBWRDVIZ2JIai1CdmVzZDZBSFRseWVK?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T16:55:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:259034553e995d8491c03824a5a07356b7ff46e6",
+      "title": "会社員の39.7％がデジタルスキル不足を実感、生成AIの業務利用率は36％ - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aU3hDQVNfQ0NITDk2RjhQdUQ0T0d5MlZ1cVFQQlZYVlJWWDdXelRSMGZySnlfdjJEek9CT1lMNlBYYlVvMWVBeXViUkxtZHhYUU1LVEVkcVpuT2FuZXNKUkpEWmFyOGQtMEtVTUNLS3hNbXU2N3V30gF8QVVfeXFMTWRpMDhVS2tWbXBRUUY4a1lFZzJSTVc1VkJDcWI4dG5fQ0sxdWg3blpHdm5FZkRiZk1udm14YndjMENndlNUb2VpTGt6VUZxM2ZQTEF3a3FERmwwcnZoWlNfeEdiSlU0aTdNNFNidXdiSy1hVTNMRmZfbmdQTQ?oc=5",
+      "source": "Google News: 生成AI 仕事術",
+      "publishedAt": "2026-12-22T16:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "ワークフロー"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:907dc60ef217991d0d9642a34d59c4a438a6caef",
+      "title": "ナレフルチャットに新機能「計算分析」を追加～生成AIによる複雑な計算・データ分析の精度向上を実現～ - ドリームニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pVVFCWlY4OFplSmJVYktrOWdtODdnNW4tTVowU09LMVVaZFc0TVhsemJ4ejNfZ3FnUnN5QVVTcXQyMjFNcURyeUtKRk5rRFk4RGNv?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T13:00:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:6b9ada73d48301fc07ed8955fd062834e7168e5b",
+      "title": "Meta「Muse」同士連携する新機能 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11Skt2NHJPblh2MklsMENieHFwOEFtT1p6ekdUUVVqY2V6UG9oaW0xMnB0Tkg1enhWSUE5RlJWeXZmNEVTMzBOTDlNU1ItLUY4?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T12:16:27.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:dcd63ef3b8e1cfc53b77472cb1f129353b28a391",
+      "title": "Muse同士が交流可能に！ 新機能「Museネットワーク」提供開始 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1udkIwazAwbDdHdml1elNPZ0VCNE9LYW83VWFwVWQ0Uzh2cHhfTFF2aUw3UFhfNkhEdjk1Z0NrOUpBRnpSTFdfaG9Ic1BKVmc2NVpYR2RPNENhQmFSLXZuNWg4Zw?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T12:06:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能"
+      ],
+      "score": 10
     },
     {
       "id": "sha1:3659607b006ac380ff2b43c00306d6e8dd782144",
@@ -1878,149 +2126,54 @@
       "score": 10
     },
     {
-      "id": "sha1:2f2940ed90f63f7d86b3aad2368dcbe210e9701b",
-      "title": "User Insightに生成AIの「誤情報チェック」機能、ハルシネーションを自動判定 - ライブドアニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MUjkwRE5JVU1CMDU2Vm9kZ2dhNER3QUVSTnJHeEdYNzFXc25qZzY1WXRJT1pDY1dwLVF1U0E1dm5Lc09MSGNsMzNabS0xWTNfVTdIWWcxNWNOTHZkUzlF?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-22T11:05:36.000+09:00",
-      "tab": "AI_LATEST",
+      "id": "sha1:da0422ad9994bb0a85a6d63c8302ea0ad87a7515",
+      "title": "にとう泰明【新宿区・教育】年間562万件の押印を削減へ！都内62自治体で校務DX - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xWW5zS2tGc3kzRW5sUVBXWDJlRm9zdmlKZVJUVGdiVHZNclczdUFnLWJKa2FtMGc4eDZwZndKWnRjaHBGeFVFYzlESlhyN1V1d1VPdS1uYU5tNWtzUTRv?oc=5",
+      "source": "Google News: 校務DX 学校",
+      "publishedAt": "2026-12-20T07:15:12.000+09:00",
+      "tab": "ICT",
       "tags": [
-        "新機能"
+        "校務DX",
+        "教育委員会・自治体"
       ],
       "score": 10
     },
     {
-      "id": "sha1:3c1bd4913f4a40ae8e7194ceac07a341c599c73a",
-      "title": "User Insightに生成AIの「誤情報チェック」機能、ハルシネーションを自動判定 - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVmhyVmZRU0RKdnN4SjRLT1RNck4wRDkwNlhlaXM1WlZCYU5YTnFIN0ZtQ3VENWtrNUVtZXBKT04wVlFBRGZKRUU2WUtCY0xscFlQZG5hTFBJRmZ3bnlwTDVBcE5KcWJvS3cySVYzSHM2c2FjWW040gF8QVVfeXFMTjFnVTJRdTBXLTcyeG10MTd2bWV4Nmdzb1NkVnJzSU02TVhFd243ZU5sOUV4ZTU3YUphUlRLSTlYYTZDMGV3cFV1eWRzTFVpMEdGMUFGX21LNlZxMm4tM2hmclRpV1FUcExVZ3N6SWJSLXRZdURobHpub09ReQ?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-22T10:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:40d843a4737ccef1daad604f4bfc473ebcd2482d",
-      "title": "InvokeAI 7.0 がリリース！プロジェクト・新キャンバス・音声付き動画生成など - CGinterest",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneUFMQUs5QUlVbFA0R2FSc2dBakJaOXpIZEVldlRVeGRFMElfQ3AydUk1cW50RnFlWjVzWTgzNmhVcFVYbnNqcnZPWTV0dlJRR0NweXMtRHNsTjQ?oc=5",
-      "source": "Google News: 生成AI 画像 音声 ツール",
-      "publishedAt": "2026-12-22T08:14:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:8112d1a0daf9eb342a107f1e9d8ec588cf802cbd",
-      "title": "話しかけるだけでPCをサッと操作! ChatGPTの新機能「Skydive」に資料編集から日程調整まで任せてみた - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZGk5M3FyNmZUcUZGSGs5UXhYOFNjR0ZZY2xMYlhpRml4YTFORUVzaG96d2hhbUxGRnM2UFBZdWdPRDRNRHd3dGdMQWNHUmtPU0pjU1Vrby1WMUhtblZaX3FR?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-22T07:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:99a0af87630167c07f7caaf5a6b9ae0974d37996",
-      "title": "AIエージェントの本番環境での運用は79%、専用セキュリティツールの導入はわずか2% - JAPANSecuritySummit Update",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUml0ekgyX0NvTWFhZlJSY3RKUFBQMFFZOUsycWVyMUJhdjlVQnhRUk04S1U4alJsRWFYN19UTmtFZm05alJwYzJ6QnBlcGMyU2ZUM1B2SThBUQ?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-22T06:02:17.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:a877026f05269968df74ff8b21dd9f195416921b",
-      "title": "Micro1、AIエージェント研究の拡大に向けOpenHandsの買収に合意 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGNyazBsLXNfWUxqZmRjWG5QemJ1dXJUWExTaEVnZW1kdFp2WXJGMTdsdTNHOThtUS00ajY0TjZNLUUxWlpqRjR5WmlaRVdYVGNjVHNTQnlFVUctaWRWZ1VjQVZBakhJeUhqU20tOHd4M2ktLUhIMHVmTzYwck9zbGVoaFgwdUx5TTZjNUFvekw?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-22T02:07:04.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:2e2797b51e5c4a4e0f569f6ab760a355fc0c49d0",
-      "title": "Stagwell、The Media MachineにAIエージェント広告を追加 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVpIclZKVHgwTkpUd1hMX3JFNnJ2bXhjVHRXbmI2U0J0Vm11YmxYV24wLVF0TU54eUNsblRUZVFIMUQxS0NFUVI1ZDN6VXk0VloxMkRIOWEyR2N1OWcxWklYRjZxeGpWMTZpRHlMT0V0VVRDYXZtLS1pQmRZR0JvVEhwNFB1clk?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-22T00:56:08.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:7827d680955e24043253b5936bdc99d1c3c28091",
-      "title": "Public Pro、AIエージェント取引プラットフォームの待機リスト開始 - FinanceFeeds",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PMmNRT3hxNDBOZkRlUUFEQ24yTWJ3TEV2SkJKaHRmSXRZY3dxY0lmbGFKbU51M05ZQmtybTVQcjJkOXF5QkZ5eVU0SUR5R0tjX0NYVDZhNDNMSGZnc1NIc1BzaEcwWGJjZE5ydEpzT3lMXzc0TEcyS0tn?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-21T23:56:39.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:27b56abd97947cae847638a11acc5bf286237c14",
-      "title": "特許1,000件の一次分類が約7分で完了。Patentfield AIRに新機能「ラベル判定」を追加 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YaVA2TklCLUtPRWNwREV5a3JXZFRHVk9vTndNRFFtMkdUYm5Qclh4Sy1qZ3lKSDc2c3pvOXhpZHRmUDNUMGFxc2h2RTVqSGs2c1k0YWJuSEtrVTYtTjlnYklHaW9sTE5Cakh3VWF0cVdXcWc5bzdlYUpESQ?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-21T20:48:53.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:e79d1b92164b702d5e2ea0b5150ad8a92bb10699",
-      "title": "Googleの「Antigravity」、リモートエージェントが無料開放に――Pro・Ultra限定から一転 - shiritomo",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JWWwzZlNNc29RdU1rd1BST2doaVVaTkl0VTVEOTVXSlMzLVViSC1qN29PNzBhdGtzNTBGazc3ai1mZw?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-21T17:17:20.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:b1c82a408975f2b53173fc41337c4f93592a3fea",
-      "title": "SHIFT AI、経営者向け新サービス「SHIFT AI EXECUTIVE」を提供開始。経営者主導の「AI経営」を支援 - www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjQUZpYXZSNnVta3NLbVRsOWU1VXJvd0ZFemJCX05mX0E1VXNESG9ZSnFIaTJDTDJTZ3c5UXFvRThWWXpLR0piejBBOVRaUnVLLV9GdnNQLW9RTU4tUW51ajh0bEstWm9DSjRNUjJn?oc=5",
-      "source": "Google News: AIツール 新サービス",
-      "publishedAt": "2026-12-21T14:48:30.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 10
-    },
-    {
-      "id": "sha1:0493170e9ed0e788e06ac2b459544939e6402613",
-      "title": "首都圏の中学入試実施校に4年連続で聞いた生成AI活用 授業で活用した教員がいるとの回答、21.5%から72.0%に - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hX2d2YlkwaVhPUmxqREE1SmpnTEc1UnBJbkxsVDJZaTdmZk5NRlhkdk1SalhoU0U2cjhKUWJkd1F3dVBZbVZVTnZwSm0tRGxSUGFuQQ?oc=5",
+      "id": "sha1:b9b52e361e0ca703ec7898b6688ae9201df1e470",
+      "title": "首都圏の中学入試実施校に4年連続で聞いた生成AI活用 授業で活用した教員がいるとの回答、21.5%から72.0%に - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HczJaNk5FOG56TzNqTlF2VEFZbElMczh5eElkbHpreXc2aWtGc2dRb1FVSm9zVlk4czV4WTNDZTc0bFkydU1ZUklMbTJMMFQzOEtjdDBFZndGdU9TcWNpc0ZNcE5zdVBRVHVZZU9WekFaZw?oc=5",
       "source": "Google News: 学校 生成AI ガイドライン",
-      "publishedAt": "2026-12-18T12:21:34.000+09:00",
+      "publishedAt": "2026-12-19T04:10:00.000+09:00",
       "tab": "AI_EDU",
       "tags": [
         "活用事例",
-        "ガイドライン",
+        "ガイドライン"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:9cf32914c5d052e2cc7b59096e843c671d14f770",
+      "title": "プレスリリース：首都圏の中学入試実施校に4年連続で聞いた生成AI活用 授業で活用した教員がいるとの回答、21.5%から72.0%に（PR TIMES） - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BN1ZIOXRnT2ZSNHdqajNnbEg1VFNkM0tPdzRnVDQyZ3JTQzFCMzNISWhjREQ5UjhKcmM3ejZNLVhkS1R3U3RGSW9ONFVZanpRMGt4ZFhxbjNReE5ZZ3d5aHNscnJuaEFy?oc=5",
+      "source": "Google News: 校務 生成AI",
+      "publishedAt": "2026-12-18T10:53:23.000+09:00",
+      "tab": "AI_EDU",
+      "tags": [
+        "活用事例",
         "校務",
         "研修"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:662cd5f15856888c3f647c93a617a3228b6504d5",
+      "title": "高校生「サイバークエスト2026」参加チーム募集…2/5締切 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQWFsV2lxYVpNUGNwRGF2UDQtZkIwekdPaVZ6Xzk5czdLamlEQ2RORFBCekZZN3hLY2xsOG5PV1gzZVdDOEo3X3V1eUVhYWtQdWhKQmNXMGlBdmJr?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-18T10:15:03.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
       ],
       "score": 10
     },
@@ -2034,8 +2187,19 @@
       "tags": [
         "活用事例",
         "ガイドライン",
-        "校務",
         "研修"
+      ],
+      "score": 10
+    },
+    {
+      "id": "sha1:7c6fecbc38d860f70d7c76e5c23b25b134de9c96",
+      "title": "スパトレ、兵庫県教委の研究指定校となる県立高校20校に学校向けAI英語学習「VerbSpark」提供 - ICT教育ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9adTZyWDRkT3FuTXM5Mlp4Y2JLYU8xYVg0eG9TMEh2Y05BaEhrUGxRalpBdnoza2hjLW03WEpFSEt2dTIwb1MwV2U5alFtdFFC?oc=5",
+      "source": "Google News: ICT教育 学校",
+      "publishedAt": "2026-12-18T09:58:24.000+09:00",
+      "tab": "ICT",
+      "tags": [
+        "ICT教育"
       ],
       "score": 10
     },
@@ -2112,76 +2276,124 @@
       "score": 10
     },
     {
-      "id": "sha1:6709ea3bd6336e634b802bb8c9ec3c4285f9987b",
-      "title": "高校教員・塾・予備校講師など調査回答者の80.3%が業務でAIを活用=ジェイシー教育研究所調べ= - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vQXp5cXRpdGFINjJBMzVFaUc5WlBnbmZBdWozdHdRUXVLY2JXd012b3JEYVFrNm1MWXo2cGZCb1E0WnpFd2J6YUlxYzIyaVZWMzBF?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-16T09:50:10.000+09:00",
-      "tab": "ICT",
+      "id": "sha1:3c1bd4913f4a40ae8e7194ceac07a341c599c73a",
+      "title": "User Insightに生成AIの「誤情報チェック」機能、ハルシネーションを自動判定 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xVmhyVmZRU0RKdnN4SjRLT1RNck4wRDkwNlhlaXM1WlZCYU5YTnFIN0ZtQ3VENWtrNUVtZXBKT04wVlFBRGZKRUU2WUtCY0xscFlQZG5hTFBJRmZ3bnlwTDVBcE5KcWJvS3cySVYzSHM2c2FjWW040gF8QVVfeXFMTjFnVTJRdTBXLTcyeG10MTd2bWV4Nmdzb1NkVnJzSU02TVhFd243ZU5sOUV4ZTU3YUphUlRLSTlYYTZDMGV3cFV1eWRzTFVpMEdGMUFGX21LNlZxMm4tM2hmclRpV1FUcExVZ3N6SWJSLXRZdURobHpub09ReQ?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T10:00:00.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "ICT教育"
+        "新機能"
       ],
-      "score": 10
+      "score": 8
     },
     {
-      "id": "sha1:ecebca5f7fa90098dced114de267791184022aeb",
-      "title": "Urth、N-E.X.T.ハイスクール構想向けのメタバース活用資料を無料公開 - ICT教育ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ISXBoSm9zLWVDUXZ3aGh0Z0d2QnJBU3lMRW5vZjlsUmhIUXAxLVJSU0Z4N0RmRUM3WUNLaGVVc3F6VjVqUlJ4X1NIQWltZw?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-16T09:45:08.000+09:00",
-      "tab": "ICT",
+      "id": "sha1:2f2940ed90f63f7d86b3aad2368dcbe210e9701b",
+      "title": "User Insightに生成AIの「誤情報チェック」機能、ハルシネーションを自動判定 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MUjkwRE5JVU1CMDU2Vm9kZ2dhNER3QUVSTnJHeEdYNzFXc25qZzY1WXRJT1pDY1dwLVF1U0E1dm5Lc09MSGNsMzNabS0xWTNfVTdIWWcxNWNOTHZkUzlF?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T10:00:00.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "ICT教育"
+        "新機能"
       ],
-      "score": 10
+      "score": 8
     },
     {
-      "id": "sha1:dc5b369ed3ebd629921f93f5df0876ff58284668",
-      "title": "AIが答えを出す時代、「執着」が質を決める～安藤昇・青山学院大学／青山学院中等部講師 - 教育家庭新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GSzJvWnNwbGpvRUZ5QUFXcXR1c3R3aTYtcWJmTWRMTWxvTDRBVEZ3THZfRnZwZll4ajl0MUZQWnNCRmhtY25XVXA5NE00cmZneTk4cjl3?oc=5",
-      "source": "Google News: ICT教育 学校",
-      "publishedAt": "2026-12-16T08:21:15.000+09:00",
-      "tab": "ICT",
+      "id": "sha1:7dae0f3dd04a06b8d92a7d3fe7a3874b9540d3f8",
+      "title": "Googleの「Antigravity」にスマホ版登場 クラウドでエージェント実行、ローカルマシンの遠隔操作も（1/2 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDakEzSGN1RFNMZ0RrT1pkVkpSVVIzSWVwWE5oQXFVNmNlTnRTSHhhcWNycHBMZU1reXlmNzVoS3AzODNaN05oMUxpem9hXzAwczdLRVRpbWRiQlhsQjYtV2RLb3ZvYTJtMFcxOA?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T09:03:12.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "ICT教育"
+        "AIツール"
       ],
-      "score": 10
+      "score": 8
     },
     {
-      "id": "sha1:41f23d1cef2698b56dcee27a73db24aa8490c33b",
-      "title": "生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信 - こどもとIT",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5odENvLXprazYxQnhxYzR2SkxtQ1FwaXp6NFlabHhENVJHSkRvOFdsR2lsRUNqeW1FbUVYUHAzRGd3M0VEMmlNXzQ2ZklFbFJ1MkRlTWFYM1RUY2tjYk42QzBPWWg?oc=5",
-      "source": "Google News: 教育 生成AI 活用",
-      "publishedAt": "2026-12-22T10:30:00.000+09:00",
-      "tab": "AI_EDU",
+      "id": "sha1:40d843a4737ccef1daad604f4bfc473ebcd2482d",
+      "title": "InvokeAI 7.0 がリリース！プロジェクト・新キャンバス・音声付き動画生成など - CGinterest",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBneUFMQUs5QUlVbFA0R2FSc2dBakJaOXpIZEVldlRVeGRFMElfQ3AydUk1cW50RnFlWjVzWTgzNmhVcFVYbnNqcnZPWTV0dlJRR0NweXMtRHNsTjQ?oc=5",
+      "source": "Google News: 生成AI 画像 音声 ツール",
+      "publishedAt": "2026-12-22T08:14:00.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "活用事例"
+        "AIツール"
       ],
-      "score": 9
+      "score": 8
     },
     {
-      "id": "sha1:ed1e6e3523cbb69cea51cb68ee96f31c98e53cd4",
-      "title": "生成AIを使わない教育か、使い方を学ぶ教育か 長久手市議会12月議会 一般質問報告④ - 選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ic3lKT1BWRHBwWDRYWjFUSVNOQjZEbThlMFhoU2EyMzMtbndKYVp5dnJibGRBdWZuVlpVM3hKN2Frd2pWUlVCTDNtSGx0Y2NXZmV0WVJPX1dVb0JQMFE?oc=5",
-      "source": "Google News: 教育 生成AI 活用",
-      "publishedAt": "2026-12-21T16:05:18.000+09:00",
-      "tab": "AI_EDU",
+      "id": "sha1:8112d1a0daf9eb342a107f1e9d8ec588cf802cbd",
+      "title": "話しかけるだけでPCをサッと操作! ChatGPTの新機能「Skydive」に資料編集から日程調整まで任せてみた - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZGk5M3FyNmZUcUZGSGs5UXhYOFNjR0ZZY2xMYlhpRml4YTFORUVzaG96d2hhbUxGRnM2UFBZdWdPRDRNRHd3dGdMQWNHUmtPU0pjU1Vrby1WMUhtblZaX3FR?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-22T07:00:00.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "活用事例"
+        "新機能"
       ],
-      "score": 9
+      "score": 8
     },
     {
-      "id": "sha1:f162441af2bbfe6cd391fbfdde2471d1c7e0bec0",
-      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学 - リセマム",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XWEJjS2hTUUNaa1lzWjR4MUJBSlFMeDRySjVuQWFzT3JSZmVLdkQzZUd2bTBFTVNBS01mNEtyQ0dUcV96ZFVRYzBUd0dtOXV4LTh3cTNVNFdRaThhZTloZGwwbDdZUQ?oc=5",
-      "source": "Google News: 教育 生成AI 活用",
-      "publishedAt": "2026-12-21T12:15:08.000+09:00",
-      "tab": "AI_EDU",
+      "id": "sha1:99a0af87630167c07f7caaf5a6b9ae0974d37996",
+      "title": "AIエージェントの本番環境での運用は79%、専用セキュリティツールの導入はわずか2% - JAPANSecuritySummit Update",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUml0ekgyX0NvTWFhZlJSY3RKUFBQMFFZOUsycWVyMUJhdjlVQnhRUk04S1U4alJsRWFYN19UTmtFZm05alJwYzJ6QnBlcGMyU2ZUM1B2SThBUQ?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T06:02:17.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "活用事例"
+        "AIツール"
       ],
-      "score": 9
+      "score": 8
+    },
+    {
+      "id": "sha1:a877026f05269968df74ff8b21dd9f195416921b",
+      "title": "Micro1、AIエージェント研究の拡大に向けOpenHandsの買収に合意 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGNyazBsLXNfWUxqZmRjWG5QemJ1dXJUWExTaEVnZW1kdFp2WXJGMTdsdTNHOThtUS00ajY0TjZNLUUxWlpqRjR5WmlaRVdYVGNjVHNTQnlFVUctaWRWZ1VjQVZBakhJeUhqU20tOHd4M2ktLUhIMHVmTzYwck9zbGVoaFgwdUx5TTZjNUFvekw?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-22T02:07:04.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 8
+    },
+    {
+      "id": "sha1:7827d680955e24043253b5936bdc99d1c3c28091",
+      "title": "Public Pro、AIエージェント取引プラットフォームの待機リスト開始 - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PMmNRT3hxNDBOZkRlUUFEQ24yTWJ3TEV2SkJKaHRmSXRZY3dxY0lmbGFKbU51M05ZQmtybTVQcjJkOXF5QkZ5eVU0SUR5R0tjX0NYVDZhNDNMSGZnc1NIc1BzaEcwWGJjZE5ydEpzT3lMXzc0TEcyS0tn?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-21T23:56:39.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 8
+    },
+    {
+      "id": "sha1:3a9e8bd0f3ddee08da044ec3e62bbb04e0bbecc0",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載 - Publickey",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JanNleXJtTVByUDJqOU80MnFHTGp3UlZJVEo2Z2p5UjBxNDdwWEtHcmlSN09ja0wxTk9xMzRJTXhJcUIyTXcyeVI0NWxlbldzcnFVcDQzQVJrSnd4SGlNMFN0Z08zQkNiLW96Vk82WE1JN0lXM0M4?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-21T23:09:36.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 8
+    },
+    {
+      "id": "sha1:b1c82a408975f2b53173fc41337c4f93592a3fea",
+      "title": "SHIFT AI、経営者向け新サービス「SHIFT AI EXECUTIVE」を提供開始。経営者主導の「AI経営」を支援 - www.tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjQUZpYXZSNnVta3NLbVRsOWU1VXJvd0ZFemJCX05mX0E1VXNESG9ZSnFIaTJDTDJTZ3c5UXFvRThWWXpLR0piejBBOVRaUnVLLV9GdnNQLW9RTU4tUW51ajh0bEstWm9DSjRNUjJn?oc=5",
+      "source": "Google News: AIツール 新サービス",
+      "publishedAt": "2026-12-21T14:48:30.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 8
     },
     {
       "id": "sha1:eb3a9d5eefa57e3a79629fb36b900382bcacade6",
@@ -2268,6 +2480,18 @@
       "score": 8
     },
     {
+      "id": "sha1:ac516df6f9a5716682ff67c709aec111d28c10b7",
+      "title": "Rubrik、Anthropic「Claude Code」向けにAIエージェントのセキュリティ基盤「Rubrik Agent Cloud」を発表 - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuR3BjT083RktwYVhyLUNteG9PTjNoVHBIVXBfaDRJbkRjMnVzWU5vYzRYcTF0LXJPZFhJMmJFWXBtcnkzMEhYQTNQaw?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-20T14:53:27.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 8
+    },
+    {
       "id": "sha1:306306ed337fe9f249925a93567ac521e594b3ff",
       "title": "言葉で指示しなくても使える生成AI。音楽生成AI「Suno」の新機能とは (アスキー) - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDdMQ21tNGZ1SDd0TFd6LXJIRDljdDk3VEozeVJSdXMxX3VWWE5GU2ZJLUxwMk56V0d4OVFvZ0xLbU9OUXBxRTJFdWdOVVFZVFhDdEwwaVlBcy1sRlM3X0J4SklDZl9aMVgyZ1A5MnFqbXM1UEd3MlNYX0lNMUxreDU3Vk1IWFNvR1V0bEN3?oc=5",
@@ -2283,7 +2507,7 @@
       "id": "sha1:6497eb4eedc9840c938fd465b0d436da599919c7",
       "title": "【今週のAIツール・ニュース総まとめ】Metaの動画・画像生成AIモデルとMuseの新機能/動画生成AI「Kling 4.5 Preview、PixVerse V7、Seedance 2.6」 - ライブドアニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RTU84QU1rVlRTaGEtVEZQUmxneDl1ZmxGeE5hY3RNZ19GUmkzTHJkb2pmSTJHczY3bHdMb1d5RUFpT1kwYktFNElHVUUxTlVHdjhZYW53STNOUnU3elVn?oc=5",
-      "source": "Google News: 生成AI 新機能",
+      "source": "Google News: 生成AI 画像 音声 ツール",
       "publishedAt": "2026-12-20T12:14:53.000+09:00",
       "tab": "AI_LATEST",
       "tags": [
@@ -2318,77 +2542,28 @@
       "score": 8
     },
     {
-      "id": "sha1:85ba9cb178accc2f2b42a7efc9b8291fa3707b32",
-      "title": "Claude、次のOpusからLLM事前学習の研究を制限 対象外の作業と旧モデルでの続け方 - https://mediadogs.jp/",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40b3RfTmtlME1IWTZ5dUVaandPeWVyeHJleTBteGJFX3R0RFppTW9oUkw0amlLbDctWUNKSi1sVU82QS1PcmE3MTZWSDR5dklVSEpOalRpNi05a2NwNGhPeEFfU0FIcm5sWVJuclJUSQ?oc=5",
-      "source": "Google News: LLM 新モデル",
-      "publishedAt": "2026-12-20T04:49:12.000+09:00",
-      "tab": "AI_LATEST",
+      "id": "sha1:41f23d1cef2698b56dcee27a73db24aa8490c33b",
+      "title": "生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信 - こどもとIT",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5odENvLXprazYxQnhxYzR2SkxtQ1FwaXp6NFlabHhENVJHSkRvOFdsR2lsRUNqeW1FbUVYUHAzRGd3M0VEMmlNXzQ2ZklFbFJ1MkRlTWFYM1RUY2tjYk42QzBPWWg?oc=5",
+      "source": "Google News: 教育 生成AI 活用",
+      "publishedAt": "2026-12-22T10:30:00.000+09:00",
+      "tab": "AI_EDU",
       "tags": [
-        "新モデル"
+        "活用事例"
       ],
-      "score": 8
+      "score": 7
     },
     {
-      "id": "sha1:41cc10482aa73f9dbf4b5ca816f7061cc7108664",
-      "title": "PixVerseレビュー：1つのプロンプトから最長60秒のAI動画を生成 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1La2VtS2Z5eFczRHdDUEhCbkF0OUZVU19PTEtSWHpqeW5WZkw4NGtCSGlQdXo3YVI3NDR6TjJycUZBVWpvSlBLVUxzSDh0N21ZLWc?oc=5",
-      "source": "Google News: 生成AI 画像 音声 ツール",
-      "publishedAt": "2026-12-20T04:39:57.000+09:00",
-      "tab": "AI_LATEST",
+      "id": "sha1:f162441af2bbfe6cd391fbfdde2471d1c7e0bec0",
+      "title": "【AXIES2026】AIエージェントの全学活用へ、鍵を握るデータ基盤の整備…東北大学 - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XWEJjS2hTUUNaa1lzWjR4MUJBSlFMeDRySjVuQWFzT3JSZmVLdkQzZUd2bTBFTVNBS01mNEtyQ0dUcV96ZFVRYzBUd0dtOXV4LTh3cTNVNFdRaThhZTloZGwwbDdZUQ?oc=5",
+      "source": "Google News: 教育 生成AI 活用",
+      "publishedAt": "2026-12-21T12:15:08.000+09:00",
+      "tab": "AI_EDU",
       "tags": [
-        "AIツール"
+        "活用事例"
       ],
-      "score": 8
-    },
-    {
-      "id": "sha1:3aad4d1a5c028a0bd99fff2d1d14ba6ffd15f2d5",
-      "title": "AI エージェント向け Bing API・MCP ツール — 14 件のツール、$0.0022 から - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XS0IzV01GQ3d5VThuZVp4Y0lfbFlrV09VYm02N2dkRU5RLUVVUGl4ellYNVJRYlVEa0ljbzhvLS1ZNF8zTUZ2NWN2UTI2THBp?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-20T03:19:11.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 8
-    },
-    {
-      "id": "sha1:134645339438643f4ef15f87f534ca380c378b33",
-      "title": "パロアルト、AIエージェントの「非人間ID」管理へクラッチ買収 Prisma AIRSに統合 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PMFp0dGRnZ1ViMDVWM2RrUXF6bzhMOWswY2NiX1N4OWZKZERiTG5nNnRnYlJfYU5HTTdBeXE5V0xBX0dhRFZTNGJ1OGx6ZkVwSUFJRks1TDh5blNrT05RbGJGZXlvSTVEcjU0VTlwcEVyTUlF?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-20T02:05:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 8
-    },
-    {
-      "id": "sha1:be23b380e69ebc875c14e6dc1c384d2998d5cfc8",
-      "title": "ソースコード解析ツール「Understand 7.2」日本語版リリース——生成AI連携とMCP機能で開発現場の解析効率を強化 - ThinkIT",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MNTBIS3BJN0pQWEkwT1d1emtkdnZ2MndPd0VBQUNkdENXZE90S2JyeWhDOU1Sa0pMXzE2WWI2d3g4REF4NTNReUpFYw?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-19T21:02:46.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能",
-        "AIツール"
-      ],
-      "score": 8
-    },
-    {
-      "id": "sha1:d60aa7fe3696de2a6cc0a752efca1ef20aa8fab8",
-      "title": "AIとの対話で、マニュアル作成。ChatSenseが新機能を提供予定 - www.tv-tokyo.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWnFJS1hYTU5hMU1acmVLak1DLVRyTVYxS056aGx4RjFNa1ppRU5KN3BSaTVxbjVOc3hXaVNNV25Gc3QwdE1DUlpWQ2M2cGdJTFAwN3dJWEtZemo3WVc5TlRHeVYxZkxiLTgyaFd3?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-19T17:49:12.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 8
+      "score": 7
     },
     {
       "id": "sha1:1a004b916aa191ae5a1594b8ba2c806fcfdee40d",
@@ -2415,16 +2590,77 @@
       "score": 7
     },
     {
-      "id": "sha1:a8166f846ecdce6f67bfafa35950f7373215609b",
-      "title": "デジタルハリウッド大学、ByteDanceの動画生成AI「Seedance」を2027年1月に全学導入。産学連携で映像クリエイターの育成へ - Brand New Creativity",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RV09xanRzX1VZWm1xY2U0NzA3eGJ4UlBqa1NoSGxVVkQxY09pTERlMFplVVM5QTJUb01XSXpnckRzd0RjV1hoZndVd2NtOWJoSkVqcDFRdWU?oc=5",
-      "source": "Google News: 教育 生成AI 活用",
-      "publishedAt": "2026-12-20T10:30:03.000+09:00",
-      "tab": "AI_EDU",
+      "id": "sha1:85ba9cb178accc2f2b42a7efc9b8291fa3707b32",
+      "title": "Claude、次のOpusからLLM事前学習の研究を制限 対象外の作業と旧モデルでの続け方 - https://mediadogs.jp/",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40b3RfTmtlME1IWTZ5dUVaandPeWVyeHJleTBteGJFX3R0RFppTW9oUkw0amlLbDctWUNKSi1sVU82QS1PcmE3MTZWSDR5dklVSEpOalRpNi05a2NwNGhPeEFfU0FIcm5sWVJuclJUSQ?oc=5",
+      "source": "Google News: LLM 新モデル",
+      "publishedAt": "2026-12-20T04:49:12.000+09:00",
+      "tab": "AI_LATEST",
       "tags": [
-        "活用事例"
+        "新モデル"
       ],
-      "score": 7
+      "score": 6
+    },
+    {
+      "id": "sha1:41cc10482aa73f9dbf4b5ca816f7061cc7108664",
+      "title": "PixVerseレビュー：1つのプロンプトから最長60秒のAI動画を生成 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1La2VtS2Z5eFczRHdDUEhCbkF0OUZVU19PTEtSWHpqeW5WZkw4NGtCSGlQdXo3YVI3NDR6TjJycUZBVWpvSlBLVUxzSDh0N21ZLWc?oc=5",
+      "source": "Google News: 生成AI 画像 音声 ツール",
+      "publishedAt": "2026-12-20T04:39:57.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 6
+    },
+    {
+      "id": "sha1:be23b380e69ebc875c14e6dc1c384d2998d5cfc8",
+      "title": "ソースコード解析ツール「Understand 7.2」日本語版リリース——生成AI連携とMCP機能で開発現場の解析効率を強化 - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MNTBIS3BJN0pQWEkwT1d1emtkdnZ2MndPd0VBQUNkdENXZE90S2JyeWhDOU1Sa0pMXzE2WWI2d3g4REF4NTNReUpFYw?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-19T21:02:46.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能",
+        "AIツール"
+      ],
+      "score": 6
+    },
+    {
+      "id": "sha1:34215700a50c064f4b46ee3d67a9ed28c2edbe6d",
+      "title": "AI エージェント向け Douyin API・MCP ツール — 167 件のツール、$0.0011 から - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56SHhQR0xRbDlVYjZjZFVHZ1djUXp5bkZCN0ZOMXpVUlpHd21mZ1hiZW1zcHVUZDI5YjB3LUZ5LXpBQ2c2RTNtSWFLU0dkN0lvWGJ3?oc=5",
+      "source": "Google News: AI エージェント ツール",
+      "publishedAt": "2026-12-19T20:19:38.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 6
+    },
+    {
+      "id": "sha1:d60aa7fe3696de2a6cc0a752efca1ef20aa8fab8",
+      "title": "AIとの対話で、マニュアル作成。ChatSenseが新機能を提供予定 - www.tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWnFJS1hYTU5hMU1acmVLak1DLVRyTVYxS056aGx4RjFNa1ppRU5KN3BSaTVxbjVOc3hXaVNNV25Gc3QwdE1DUlpWQ2M2cGdJTFAwN3dJWEtZemo3WVc5TlRHeVYxZkxiLTgyaFd3?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-19T17:49:12.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能"
+      ],
+      "score": 6
+    },
+    {
+      "id": "sha1:fabe521e693534bbb6849d8e9fbbfd902659fb2a",
+      "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応 | Do＆Do. 株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybHE3eVJfendyelVLMXc5bHZtSXZkR3lsQ3daSi0tWkRpdkpBYjJpYUduMTRtSktkLWgzNTBBb3VYanBqb1o3d2RWMVVxVXlkUFpsZldLYkVQSDJpLXJqOE9vSlIwNG1UanRJ?oc=5",
+      "source": "Google News: 生成AI 画像 音声 ツール",
+      "publishedAt": "2026-12-18T22:54:25.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "AIツール"
+      ],
+      "score": 6
     },
     {
       "id": "sha1:d34910de97b4f950e5937066ec7b806ac5f10391",
@@ -2451,23 +2687,24 @@
       "score": 6
     },
     {
-      "id": "sha1:dc66487800981939a0755cf25a99f3954a85f6cb",
-      "title": "アドビ、パーソナルAIエージェントによるショッピング体験の急速な変革に応え、企業の顧客獲得を支援する新ツールを発表 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pNkhGdkFURDh5cFR1SEtyVDNfMEFPSWtvc1RlLW5QQzBqVnlzcEtQUWY2RUluTlRaYng3bnA3VXlRTU1Ea0dFdTVuaC1WRHJBNVB6MUlHd2xua0x3bzlIckRsTEItdEg3MTB3?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-18T11:00:03.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
       "id": "sha1:8d4c345b4cfa3c53dc3a2247ee035236b6721f58",
       "title": "メタのAIエージェント「Muse」、会話だけで自分専用アプリを生成する新機能「スペース」が話題に - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Vc2dKQTRBSEtsVGt0Zl9melNpOWxkNUJqbU9SV0VuS01yeHdWOWZuT3lvUUtqZmRWallKYTRSUU55QzJjLW1MV002dXNZSW1CSHNJTUJfNEtBY2lSbWk3V0I4VzNacTAtSDdXR3VDQXg5ZGRo?oc=5",
       "source": "Google News: 生成AI 新機能",
       "publishedAt": "2026-12-18T07:55:00.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能",
+        "AIツール"
+      ],
+      "score": 6
+    },
+    {
+      "id": "sha1:469c22e3a31a5b75bda524ecdadb72dabcb79662",
+      "title": "【神機能】Muse「スペース」が凄い…話すだけで「自分専用アプリ」が完成する実力 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Cc0EtNGtzWVQtQlBxQnRPRTd2SEdqS1ZOTWZRemxiNG9EbU5ONjFmc3d4OW92cUk5eFpqbld1MUxxdzZjWjhiX1plSF9lN1Y3MkNV?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-18T07:10:00.000+09:00",
       "tab": "AI_LATEST",
       "tags": [
         "新機能",
@@ -2584,6 +2821,18 @@
       "score": 6
     },
     {
+      "id": "sha1:63ba084d4d49f2336a787d7de8dc39a42023cd14",
+      "title": "複雑な売り方に強い販売管理「Scalebase」、新機能「AI帳票」をリリース。データからAIが帳票を作成し、修正も言葉で頼むだけ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wV3U4UXNiUVFQN2ZBLU84UGx5THJyUnJpS0pGNVFjbjRzQkNGV0s4T09DWUljQ25abThpSDh3LV9HeEcyZ2dxcGVrZUhTRjgyRFBpNEZKNnk2V2Y3MlpqenplLTVtVlZwb0dZ?oc=5",
+      "source": "Google News: 生成AI 新機能",
+      "publishedAt": "2026-12-17T10:00:02.000+09:00",
+      "tab": "AI_LATEST",
+      "tags": [
+        "新機能"
+      ],
+      "score": 6
+    },
+    {
       "id": "sha1:fea6a73fdec8bb8fda03c1aede88d302633697fc",
       "title": "メタ、最長30秒の音声同期動画生成AI「Muse Video 2」公開 広告制作ツールにも搭載 - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BNk1VUlBNdzQ0UjRzd3RLVzJJaWdHY2JCLWZ6Q2VyTWZHRWxNWndwZDBGMzFRTmJ3Z1hmekVnSG11RTYweVBnZzBXWTVCOHVQdTBYWkxjdjJDNVVzc1dmUlNUS09ocG1fMGhUVV9abGtraWc0?oc=5",
@@ -2632,137 +2881,14 @@
       "score": 6
     },
     {
-      "id": "sha1:872511a23a9164a3e38b8ce674ced79f78601e19",
-      "title": "AIで効率化する「1.2倍人材」で終わるか、仕事の構造を変える「5倍人材」になるか。『ヤバイくらい出世する仕組み化仕事術』松田幸之助 著 12月23日（水）発売 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoUVRKSE1md2JPeFVtaVVnYm10VUllQVQ3My15a0RwWjY0R1IyNkNISG5YZW5EM3FibTZlVS1PRHloWUtmSFdQRmhubmx1NXN0REluSzFhS0cwdExtWUhNcWc1SlUxNEY4VlE?oc=5",
-      "source": "Google News: 生成AI 仕事術",
-      "publishedAt": "2026-12-16T08:50:01.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "ワークフロー"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:d64f522252252493f4b803443472df7b07f70bdb",
-      "title": "IPA、AIセキュリティ短信12月号を公開 AI攻撃ツールの悪用拡大やAI基盤の脆弱性に警鐘 - JAPANSecuritySummit Update",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12SUZQN3A2ZjFFWUxJNXpxZGNfZmV6UG52dTZYLVRWY2pYTVh3bzJvV2o4azVTREdrTzNTbDNEN05KWm1SU3NiTXRLcVZjbW10bmE5cFI4bWtyUQ?oc=5",
+      "id": "sha1:92f55767af5a082eb9960fece8ab54e87fdb18d2",
+      "title": "通信AIエージェントを支えるテレコムハーネスアーキテクチャ | 企業・IR - ソフトバンク",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05VGRiNGtxbGZoWi1DOFdnTVN4c2ZQM3JPSVdVOGVydXNaZU9wZV9FaElhMlQ3TmVRaDk3eEt3b3VVNy14TEJXdHJURWlfSTAwcWQ4ek1DdWJPRDJ5ZUhXSy1qUi1yaUpGNk1FdA?oc=5",
       "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-16T08:01:24.000+09:00",
+      "publishedAt": "2026-12-16T14:02:20.000+09:00",
       "tab": "AI_LATEST",
       "tags": [
         "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:9e783b52dd0f77276b286748eb3337195e14635f",
-      "title": "HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 (PC Watch) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa21LVDJ0bnUtVTlIYkFmT2dESjVMZmoyMnJtTTZCZTd5UDhab0ZtSGw1RlU5MDFkWHlpWWpTSXhENy1mWDQzVEpCbVBkV1pDRXZPNXRSQnRGU01yVHpDNG9tT2tZdXBYOUh3REgzLTIzV3phY2poSEktcGxBbDZCNVFXSXFpLVdsUmR3ak13?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-16T06:34:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:7f0f16a9c968b838130c8ee49af285a0ecfd25d0",
-      "title": "HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 - PC Watch",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14NDNwOGpqTUljVDBGbjlWZ2xiYllKQXJkc3hFSTd2Q240SHBrcWxwYVZHVTY3ckJjNnN5LTV5dkpuZWVhYzJtVEpNNUY3YzNNRUdzbjFJVTlVRFduQ2lXYWF5aw?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-16T06:19:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:012ce1fd08178404b529d9079cee3d445b87792b",
-      "title": "ChatGPTにPC操作代行で新機能 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NMnhnM1RabklzZk54TFI5MzY3RXhzOWVGNDhCLUsxVWtpLTlCdjdIVzNIRkFJYUV4d0R2MTc2LVNWYzMtYVhTU2gtV1lfQ1l5?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-15T23:04:09.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:0c1b65b37eff7aef0fb706ec96aaba2593cac2d5",
-      "title": "Canva、画像・動画・音声モデル22種をDream Labに導入 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oS0pOVElPUGdlcDB5RlhBRmgwbkJONjMyems5V3ctOWpPZDVwOTRSM1NvNElDSUltT2FZTW1scXFGUUktVXFBR1l4WVFfdHlISHBfTll1SlR0ZDBZUkMxUlRCVFgtQ3RoLV9ySk1pMm5pTDNzVDRab1JMWQ?oc=5",
-      "source": "Google News: 生成AI 画像 音声 ツール",
-      "publishedAt": "2026-12-15T23:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新モデル",
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:1e9de99cc05ed40f994cd38c7c6a91d4ce862128",
-      "title": "チャットＧＰＴに新機能、パソコンに話しかければ「メール作成」「資料編集」…情報が意図せず伝わる恐れも - 読売新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mZUlabXNUU1VRclpxLUhZeXh0RkM0cjJKYm9HN19weDBKd2I0WV9zcUdRbFp1RlBrdjZ5d1Z6eGxKYk1YdWZoUUxPUEdCazgxay1vdEVKOTBOWHRPNnFuN3BBcEw?oc=5",
-      "source": "Google News: 生成AI 新機能",
-      "publishedAt": "2026-12-15T22:15:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新機能"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:518aa880e6305ed2782122305d73fc8efa71788b",
-      "title": "Qwenとは？モデル一覧・料金、できること・機能、他社モデルとの違い、検証結果から使い方まで解説！2026年12月最新版 - AI Market",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKc2NiUnpZalo0LUhpS3N3ZDgtaGJYTnpmSjJmTjRiZ1FobHZzOHZhcy1LdTRNeGtTMlY1bHpUcjlGeHlVSDdrSzRTaXFGdw?oc=5",
-      "source": "Google News: 生成AI 画像 音声 ツール",
-      "publishedAt": "2026-12-15T17:00:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "新モデル",
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:19787bfb557665c5a089501d3826c0e3e84c0a60",
-      "title": "サカナAI、ソフト開発AIエージェント「Sakana Code」提供開始（あたらしい経済） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jNF9uQmt1aW05TzRlbWVBZkxOLUE4ZjB6dTFJdEEyMVhBNTE0UHdSQzdINEpWNGFUN0Fra3MxRzhEaUtmbmtPaWcydEtGWlFGT0dSV2VWaG9hVXFhVDdEUjZxWjlHOEt1S2xsTGdUenJrVzNwcGJUV2Q5NTNKaWc?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-15T15:14:30.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:17ce7b8d206e50f26323023e482912de0694ab13",
-      "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました - Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVXRQRndkMTJaRzh5aHk4cld2Zllxb2dzbVVoRVkzb2t6a0R6RVJOaXJoV21YRHJlQWFtRmV0QTJnT3kxQ0s5UEQtdTc3UTdVX2FzWGJUNHRubTJWZzZ4bndjMS13QQ?oc=5",
-      "source": "Google News: AI エージェント ツール",
-      "publishedAt": "2026-12-15T14:21:56.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール"
-      ],
-      "score": 6
-    },
-    {
-      "id": "sha1:222ea0297da896268b9314b2b6685184889cd198",
-      "title": "『生成AIでアプリづくり』が999円！インプレスのIT本が999円セール、Kindleストアで大感謝祭 - 窓の杜",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QeEhCQ1VOYWdrRkl1Z0M4Q3JOdEZfVXBRaXJfS3dIWWJJYlBuNWJDR1lHUTFjYkxPQ0ktSEJpbGNZenQyZ3lVak1nblNvQjBMNjNwQjFGXy0yd2F5aUtyaHBMVm5KMTBNVzNwNHItWFdQWWtyUFE?oc=5",
-      "source": "Google News: 生成AI 仕事術",
-      "publishedAt": "2026-12-15T12:05:00.000+09:00",
-      "tab": "AI_LATEST",
-      "tags": [
-        "AIツール",
-        "ワークフロー"
       ],
       "score": 6
     },
